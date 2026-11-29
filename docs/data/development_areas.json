@@ -1,5 +1,362 @@
 [
   {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "특히 고속철도(KTX) 광명역을 중심으로 전국을 연결하는 광역교통망과 수도권의 풍부한 배후 수요, 광명시흥 3기 신도시 개발계획과 연계한 체계적인 개발 가능성을 핵심 강점으로 제시했다. 신도시 조성과 발맞춰...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261129025576221",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "하남시",
+    "dev_type": "신도시",
+    "summary": "서울 방면 버스노선 확충을 위한 국토부의 조정 역할과 함께 지구별로 분산된 교통대책을 하남시 전체 교통망과 연계하고 계획 수립 단계부터 지방자치단체의 참여를 보장하는 방안도 제시했다. 신도시 개발에 따른...",
+    "source_url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108186",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "전주시",
+    "dev_type": "산업단지",
+    "summary": "앞서 시는 국가탄소산업단지 기반시설 조성과 기린대로 간선급행버스체계(BRT) 구축, 장기미집행 도시계획도로 보상 등 3개 계속사업의 재원 확보를 위해 지방채 발행을 추진했다. 그러나 상임위 심의 과정에서 발행...",
+    "source_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451302",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "용인시",
+    "dev_type": "산업단지",
+    "summary": "신 의원은 기흥호수공원 조성을 위해서는 횡단보도교 건설뿐 아니라 한국농어촌공사 소유 부지의 확보 및... 반도체 산업단지 출퇴근 교통, 용인FC 홈경기 교통대책 등 다섯 가지 현안을 차례로 짚었다. 먼저 20년 넘게...",
+    "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338058",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "광주",
+    "dev_type": "산업단지",
+    "summary": "지역산업의 인공지능(AI) 전환(AX)과 시민 중심의 AI 도시 조성을 하나의 지역혁신 전략으로 추진해야 한다는... 충남은 소재·부품·장비산업단지의 제조 데이터와 천안·아산의 AI 도시서비스를 연결하고, 광주·전남은 AI...",
+    "source_url": "https://www.etnews.com/20261127000264",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "울주군",
+    "dev_type": "산업단지",
+    "summary": "이 같은 기술력이 집약된 곳이 울산 울주군 온산국가산업단지에 자리한 온산제련소다. 서울역에서 KTX로... 기존 연못 부지를 활용해 조성 중인 이 공장은 현재 약 50% 수준의 공정률을 보이고 있다. 올 3월 착공했으며...",
+    "source_url": "https://www.topdaily.kr/articles/113176",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "창업도시",
+    "dev_type": "기타개발",
+    "summary": "이번 출정식은 중소벤처기업부의 '창업도시 조성 프로젝트' 공모에 대응하기 위한 것으로, 충남은 천안... 2020년 강소연구개발특구 지정을 시작으로 디스플레이 소재·부품·장비 특화단지와 국가첨단전략산업 특화단지...",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1196007",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "울산",
+    "dev_type": "산업단지",
+    "summary": "특히 에쓰오일(S-OIL)이 울산 온산국가산업단지에 조성한 초대형 석유화학 설비 ‘샤힌 프로젝트’가 공사 기간 연장과 추가 비용 부담을 안기면서 DL이앤씨의 수익성에 악영향을 미친 것으로 나타났다. 발주처에는...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112900697.html",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "사천시",
+    "dev_type": "산업단지",
+    "summary": "계기\"라며 \"기업을 경영하기 좋은 환경과 근로자가 머물고 싶은 산업단지를 조성하겠다\"고 말했다. 산업단지의 지속적인 경쟁력 확보를 위해서는 기업 지원과 함께 근로자의 주거·문화·복지 환경 개선이 병행돼야 한다.",
+    "source_url": "https://view.asiae.co.kr/article/2026112911465063955",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "사천시",
+    "dev_type": "산업단지",
+    "summary": "선정은 산업단지의 부족한 정주·문화 기반시설을 확충하고, 근로자와 지역주민이 체감할 수 있는 변화를 만들어 갈 중요한 계기\"라며 \"기업하기 좋은 환경과 근로자가 머물고 싶은 산업단지를 조성하겠다\"고 말했다.",
+    "source_url": "https://www.idomin.com/news/articleView.html?idxno=2020806",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "과학도시",
+    "dev_type": "산업단지",
+    "summary": "초기에는 광주송정역과 평동산업단지, 첨단지구 일대 주요 간선도로를 중심으로 운행하고 차량별 기술... 9km 구간을 중심으로 충청권 자율주행 상용화 지구 조성사업을 추진하고 있다. 지난 1월에는 한국전자통신연구원...",
+    "source_url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923647",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "국가시범도시",
+    "dev_type": "산업단지",
+    "summary": "ZONE)이 조성된다. 커뮤니티시설은 단지별로 피트니스센터와 골프연습장, 필라테스룸, GX룸, 건식 사우나... 명학산업단지가 자리잡고 있다. 분양 관계자는 \"국가시범도시 선도지구에서 처음 선보이는 대규모...",
+    "source_url": "https://www.joongdo.co.kr/web/view.php?key=20261129010010021",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "기업도시",
+    "dev_type": "산업단지",
+    "summary": "인공지능(AI) 데이터센터 유치와 RE100 산업단지 조성 등 주요 사업의 추진 상황과 지역 발전 방향도 설명했다. 이어진 토론에서는 기업도시 개발 과정에서 지역사회와의 상생 방안, 기업의 환경·사회·지배구조(ESG) 경영과...",
+    "source_url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36579",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "경주시",
+    "dev_type": "산업단지",
+    "summary": "미래산업 육성 △젊은이가 돌아오는 부자 농어촌 조성 △매력적인 미래 도시환경 조성 △시민행복 증진 및... 이와 함께 혁신형 소형모듈원자로(i-SMR) 유치를 지속 추진하고, 문무대왕과학연구소와 SMR 국가산업단지...",
+    "source_url": "https://www.kbsm.net/news/view.php?idx=543749",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "공공주택지구",
+    "dev_type": "신도시",
+    "summary": "과밀억제권역 내 주택 위주의 공급은 베드타운만 양산할 뿐이라며, 신도시 조성 시 공업지역 물량 배정을 통한 도시첨단산업단지 지정 등 실질적인 기업 유치 및 일자리 창출 기반을 마련해 줄 것을 요청했다. 지구별...",
+    "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338054",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "미사",
+    "dev_type": "신도시",
+    "summary": "이에 따라 신규 신도시 조성 과정에서 공업지역 물량을 배정하고 도시첨단산업단지를 지정할 수 있도록 제도를 개선해 기업 유치와 일자리 창출에 필요한 기반을 마련해 줄 것을 국토부에 건의했다. 미사 K-컬처지구와...",
+    "source_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33508",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "GS그룹은 28일 강원도 동해시 북평제2일반산업단지에서 이재명 대통령과 허태수 GS그룹 회장, 정부·국회... 전후방 산업의 기술개발과 대규모 실증 테스트베드를 포함한 산업 클러스터 조성을 추진한다. 현재 10...",
+    "source_url": "https://www.aitimes.kr/news/articleView.html?idxno=42936",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "경주시",
+    "dev_type": "기타개발",
+    "summary": "APEC 문화의 전당 조성과 보문관광단지 대규모 리노베이션 등 포스트 APEC 핵심사업도 국비 확보를 통해 사업 추진 동력을 확보할 계획이다. 산업 분야에서는 원자력과 미래자동차를 양대 성장축으로 육성한다. 혁신형...",
+    "source_url": "https://www.hidomin.com/news/articleView.html?idxno=731432",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "도심융합특구",
+    "dev_type": "산업단지",
+    "summary": "또 “반도체 클러스터 기반 조성과 산업단지 조성은 물론이고 팹이 착공하면 1만2,000명에서 1만3,000명의 건설 인력이 들어온다. 이들을 위한 거처가 필요할 것”이라며 1만 호 정도의 공공임대주택 공급 필요성을 언급한...",
+    "source_url": "http://www.jndn.com/article.php?aid=1795916081443926004",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "사천시",
+    "dev_type": "산업단지",
+    "summary": "싶은 산업단지를 조성하겠다”고 말했다. 한편 이번 사업은 산업단지의 경쟁력을 생산시설이나 기업 지원에만 한정하지 않고 근로자의 주거·문화·여가 환경까지 함께 살피는 계기가 될 전망이다. 아울러 시는 제1...",
+    "source_url": "https://www.viva100.com/article/20261129500279",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "경주시",
+    "dev_type": "산업단지",
+    "summary": "미래산업 육성 △농어촌 경쟁력 강화 △미래 도시환경 조성 △시민복지 확대 및 청년 정착 지원... 혁신형 소형모듈원자로(i-SMR) 유치와 문무대왕과학연구소, SMR 국가산업단지를 연계한 원자력 산업 기반을 구축하고...",
+    "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088881",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "당진시",
+    "dev_type": "산업단지",
+    "summary": "효율적인 산업단지 운영을 지원하는 사업이다. 또한, 제조 AX 산학혁신파크 조성은 AI 시대 맞춤형 교육 인프라를 구축하고, 그린철강과 미래 모빌리티 산업에 특화된 전문 인력을 양성할 계획이다. 이날 설명회에서는...",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1196028",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "덕흥동",
+    "dev_type": "산업단지",
+    "summary": "사진은 호남 반도체 국가산업단지 지반 보강에 활용될 예정인 토사를 지난 13일 전남광주 서구 덕흥동... 미국이 자국 내 반도체 생산시설 확대를 압박하면서 한국 정부의 반도체 클러스터 조성 계획까지 문제 삼고...",
+    "source_url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316477",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "당진시",
+    "dev_type": "산업단지",
+    "summary": "투입해 산업단지의 에너지 효율 향상과 탄소중립 실현을 지원하는 대형 프로젝트다.세부 사업은 △에너지 자급자족 인프라 구축(320억원) △AI 통합관제센터 구축(130억원) △제조AX 산학혁신파크 조성(82억원) △스마트...",
+    "source_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010943",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "송정동",
+    "dev_type": "산업단지",
+    "summary": "김창래 의원은 송정동 일반산업단지 내 건립 중인 LS전선 동해인증시험센터와 관련해 △건축허가 추진 경위... 도심 돌리네 달빛길 조성사업 현장 등을 방문한다. 제4차 본회의는 12월 16일 오전 10시 개의한다.",
+    "source_url": "https://www.kado.net/news/articleView.html?idxno=2087828",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 GS AI 데이터센터 착공식이 열렸다고... 내년에는 AI 데이터센터 관련 기술 개발과 대규모 실증 테스트베드를 포함한 산업 클러스터 조성에도...",
+    "source_url": "https://www.sedaily.com/article/20120196?ref=naver",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "도심융합특구",
+    "dev_type": "산업단지",
+    "summary": "(AI) 산업 혁신거점 조성에 박차를 가할 계획이라고 29일 밝혔다. 특히 시는 △새만금의 로봇 제조·양산... 시는 이곳을 'AI 신뢰·제조 실증 도시첨단산업단지'로 육성한다는 방침이다. AI가 실제 로봇과 제조설비 등 물리...",
+    "source_url": "https://www.etnews.com/20261126000122",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "경주시",
+    "dev_type": "산업단지",
+    "summary": "미래산업 육성 △젊은이가 돌아오는 부자 농어촌 조성 △매력적인 미래 도시환경 조성 △시민행복 증진 및... 이와 함께 혁신형 소형모듈원자로(i-SMR) 유치를 지속 추진하고, 문무대왕과학연구소와 SMR 국가산업단지...",
+    "source_url": "https://www.mhns.co.kr/news/articleView.html?idxno=770992",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "계양구",
+    "dev_type": "산업단지",
+    "summary": "방문 첫날 대표단은 서운일반산업단지 입주기업 2곳과 계양테크노밸리 조성 예정지를 찾아 지역 산업의 발전 상황과 향후 성장 가능성을 확인하고 기업 간 협력 확대 방안을 모색했다. 이어 박형우 계양구청장과 만나 두...",
+    "source_url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316752",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "강원특별자치도는 28일 오전 11시 30분 동해시 북평제2일반산업단지 사업 현장에서 ‘동해 GS AI데이터센터 착공식’을 열고 1단계 1.2GW 설비 조성에 들어갔다. 이번 사업은 지난 6월 29일 정부가 발표한 ‘3대...",
+    "source_url": "https://www.viva100.com/article/20261129500026",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "부산",
+    "dev_type": "산업단지",
+    "summary": "이른바 '부산형 판교 테크노밸리'로 추진되는 산업단지다. 8만4000명의 고용 유발 효과와 27조4900억원의 부가가치 유발 효과가 기대된다. 2032년 준공이 목표다. 인근에선 명장공원 민간공원조성 특례사업도 추진...",
+    "source_url": "https://news.bizwatch.co.kr/article/real_estate/2026/11/27/0037",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "제주",
+    "dev_type": "산업단지",
+    "summary": "하원도시첨단산업단지에 집중적으로 유치할 계획이다. 아울러 도내 우주환경시험시설을 확충해 중소 협력사들이 부품 제작부터 환경시험, 최종 위성체 조립까지 제주 안에서 일괄 해결하는 완결형 제조 생태계를 조성...",
+    "source_url": "https://biz.heraldcorp.com/article/10950493?ref=naver",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "제주",
+    "dev_type": "산업단지",
+    "summary": "하원도시첨단산업단지에 집중적으로 유치할 계획이다. 아울러 도내 우주환경시험시설을 확충해 중소 협력사들이 부품 제작부터 환경시험, 최종 위성체 조립까지 제주 안에서 일괄 해결하는 완결형 제조 생태계를 조성하...",
+    "source_url": "https://biz.heraldcorp.com/article/10946647?ref=naver",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "해운대구",
+    "dev_type": "기타개발",
+    "summary": "해운대구 반여동,반송동,석대동 일원 1.912㎢ 면적에 정보통신기술(ICT), 융합부품소재, 영상 콘텐츠 등 첨단산업을 유치하기 위해 조성하는 단지로 오는 2032년 준공이 목표다. 완공 시 8만4000명의 고용 유발 효과와...",
+    "source_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888264",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "기금 조성을 병행하는 것은 미래세대에 부담을 떠넘기는 것이라며 전면 재검토를 촉구했다. ◆서울 도심... GS그룹은 28일 동해시 북평제2일반산업단지에서 이재명 대통령이 참석한 가운데 동해 GS AI 데이터센터...",
+    "source_url": "https://www.newscj.com/news/articleView.html?idxno=3452965",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "전북",
+    "dev_type": "산업단지",
+    "summary": "전북 진안군이 산업단지 조성을 위한 사전 검토와 기업 유치 전략 마련에 나섰다. 전춘성 진안군수는 지난 26일 대구광역시 한국산업단지공단 본사를 방문해 산업단지 개발·관리 전문기관의 경험을 바탕으로 지역 여건에...",
+    "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088678",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "이 대통령은 28일 동해시 북평제2일반산업단지에서 진행된 GS그룹의 인공지능 데이터센터 건설 기념행사에... 전체 사업은 각각 1.2기가와트(GW)의 설비를 조성하는 두 단계로 추진된다. 모든 시설이 들어서면 총 2.4GW에...",
+    "source_url": "https://www.jemin.com/news/articleView.html?idxno=848775",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "배후도시",
+    "dev_type": "산업단지",
+    "summary": "전주와 김제의 자율적 행정통합을 추진하고 새만금과 연계한 광역경제권 조성을 이끌 시민사회단체가 공식... 새만금 신항만과 배후도시·산업단지의 연계 발전, 광역교통·물류체계 구축, 에너지·농생명·첨단산업 육성...",
+    "source_url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721849",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "전북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "전북 익산역 증축공사 규모가 당초 계획보다 대폭 확대되면서 미래 철도 수요 대응과 역세권 개발사업에 탄력이 붙을 전망이다. 익산시는 지난 27일 시청 다목적홀에서 국가철도공단 주관으로 '익산역 증축공사...",
+    "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088945",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "아산시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "특히 풍기역 신설과 도시개발사업이 함께 추진되면서 철도교통 접근성 향상은 물론 역세권을 중심으로 한 주거·생활 기반시설 확충 등이 상호 상승효과로 작용해 인근 기존 시가지와의 연계성을 높이고 아산 원도심의...",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1196011",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "충남",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "아시아투데이 이신학 기자 = 풍기역 신설로 역세권 개발 기대가 커지고 있는 풍기역지구 도시개발사업이 본 궤도에 올랐다.충남 아산시가 2028년 상반기 착공 예정인 신설 풍기역을 포함하는 풍기역지구 도시개발사업에...",
+    "source_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010010928",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "대곡지구",
+    "dev_type": "신도시",
+    "summary": "정부는 대곡역 남측까지 아우르는 통합역세권 개발을 추진할 방침이다. 결의안은 대규모 공공분양 물량이 한꺼번에 공급되면 일산 1기 신도시 재건축과 능곡·원당 등 원도심 정비사업의 분양 수요가 위축될 수 있다고...",
+    "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=328896",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "아라지구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "여기에 기존 계획대로 5만 가구 이상이 들어서는 김포한강2콤팩트시티와 풍무역세권 도시개발사업, 북변 3∼5지구 재개발사업까지 줄줄이 대기하고 있어 고촌 아라지구 3만 7,000가구 추가 공급은 기존 교통난에 기름을...",
+    "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=328846",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "아산시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "특히, 풍기역 신설과, 풍기역지구 도시개발사업이 함께 추진되며 철도교통의 접근성 향상은 물론 역세권을 중심으로 한 주거·생활 기반시설 확충 등 상호 상승효과가 형성될 것으로 아산시는 기대하고 있다. 이외에도...",
+    "source_url": "https://www.viva100.com/article/20261129500022",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "광명",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "연말까지 여의도 은하아파트와 삼익아파트 재건축, 사가정역세권 재개발, 독산2구역 재개발, 광명 하안주공12단지 재건축 수주를 이어간다는 전략이다. 이 밖에도 올해 대우건설이 8조원대, IPARK현대산업개발이...",
+    "source_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206458",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "삼성동",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "업계에서는 “삼성역 역세권개발 현대 GBC개발이 완료되면 삼성생명의 땅값은 7~8배 뛴다고 봐야할 것”이라고 전망하고 있다. 두 기업의 부동산 투자 방식에도 차이가 있다. 삼성생명이 상대적으로 적은 자금으로...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/11/27/2026112700853.html",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "항소심에서는 1심의 쟁점에 더해서, 2023년 3월 15일 윤석열 전 대통령이 직접 용인 반도체 국가산단을 발표하기 이전에 전력이나 용수공급의 용이성에 대한 검토가 없었다는 점을 주장하고 있다. 산업단지 지정요건 중...",
+    "source_url": "https://vop.co.kr/A00001697819.html",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "통합특별시",
+    "dev_type": "산업단지",
+    "summary": "대규모 국가산단 등 복합적인 재난 위험에 상시 노출된 지역\"이라며 \"이러한... 이 의원이 제시한 자료에 따르면, 통합특별시 전체 펌뷸런스 지정대상 차량 123대...",
+    "source_url": "http://www.breaknews.com/1255026",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "남양주시",
+    "dev_type": "신도시",
+    "summary": "다음 주는 실수요자들의 관심이 높은 수도권 3기 신도시 공공분양 물량이 청약 접수를 대기하고 있다. 경기 남양주시 ‘왕숙 한신더휴 센텀(379가구)’의 1순위 청약 접수가 이뤄지기 때문이다. 해당 단지는 민간참여...",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611290639273820052",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "서울",
+    "dev_type": "신도시",
+    "summary": "2028년부터 3기 신도시 공급이 본격화한다고 해도 서울 주택시장의 공급 부족을 직접 해결하기는 어렵다. 여기에 다주택자들이 시장에서 점점 사라지고 있다는 점도 문제다. 다주택자는 전세와 월세를 공급하는 역할을...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/11/27/2026112700736.html",
+    "pub_date": "2026-11-29"
+  },
+  {
+    "region": "진안군",
+    "dev_type": "산업단지",
+    "summary": "진안군, 한국산업단지공단 찾아 산업단지 조성 방향 자문  신아일보",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1idUtxWmdaUnlUdFl4dTFJenJoalMxLUJxbjExc3VBcjRaSXdwR0JBaEQ3bEF2Y0o3QjZmbjIzWlBKRDU4NjFOVkYyOWxWVHhpNEpUbzJIdy0tU2lZMlZkT2dBVkhWdHBFSDJZZGxOcWU?oc=5",
+    "pub_date": "2026-11-29"
+  },
+  {
     "region": "강원도",
     "dev_type": "산업단지",
     "summary": "▲  이재명 대통령이 28일 강원도 동해시 북평제2일반산업단지에서 열린 동해 GS AI데이터센터 착공식에서... 한편, GS는 이날 AI 데이터센터 건설부터 운영 산업 생태계 조성에 이르는 단계별 구축 계획과 함께, 대규모 AI...",
@@ -382,6 +739,216 @@
     "dev_type": "신도시",
     "summary": "12월 첫째 주에는 남양주 3기 신도시를 포함해 전국에서 4천215가구가 공급된다. 28일 부동산 전문 리서치업체 리얼투데이에 따르면 내주에는 오피스텔, 민간임대, 민간참여 공공분양을 포함해 전국 12개 단지...",
     "source_url": "https://www.yna.co.kr/view/AKR20261127116200003?input=1195m",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "판교신도시",
+    "dev_type": "신도시",
+    "summary": "김대중 정부에서 판교신도시 건설 추진을 본격화한 김윤기(金允起) 전 건설교통부 장관이 27일 오후 5시... 정부와 여당이 벤처단지 20만 평을 포함한 개발계획을 확정한 것은 고인이 퇴임한 뒤인 2001년 9월이었다....",
+    "source_url": "https://www.yna.co.kr/view/AKR20261128046500505?input=1195m",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "교산신도시",
+    "dev_type": "신도시",
+    "summary": "아울러 위원회 측은 지난 2018년 12월 19일 교산신도시 개발계획 발표 당시 국토교통부와 LH, 하남시가 원주민 재정착을 약속했으나 현재의 제도로는 재정착률이 10% 안팎에 그칠 것으로 우려된다고 밝혔다. 지역 정치권의...",
+    "source_url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108174",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "고흥군",
+    "dev_type": "산업단지",
+    "summary": "특히 고흥 우주발사체 국가산업단지 조성계획이 정부 승인을 받으면서 산업 기반시설과 연계한 교통망 확충 필요성도 커지고 있다. 우주산업 관련 기업과 연구시설, 전문인력의 접근성을 높이기 위해서는 산업단지...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261128027245892",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "강원도는 28일 동해시 북평제2일반산업단지 내 사업 부지에서 아시아 최대 규모인 ‘동해 GS AI데이터센터... 클러스터 조성 공모와 ‘AIDC 얼라이언스’ 운영을 통해 전후방 산업 육성을 적극 지원할 계획이다. 우상호...",
+    "source_url": "https://www.segye.com/newsView/20261128505893?OutUrl=naver",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원특별자치도",
+    "dev_type": "산업단지",
+    "summary": "생태계를 조성하는 데 최선을 다하겠다\"고 밝혔다. 한편 원주 미래항공기술센터는 강원특별자치도 원주시 부론일반산업단지에 위치한 특수목적 유·무인 드론 및 미래항공기(UAM 등)의 성능·안전성 시험·평가 및 인증...",
+    "source_url": "https://www.bzeronews.com/news/articleView.html?idxno=825984",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "충북",
+    "dev_type": "산업단지",
+    "summary": "체계적인 산업단지 조성과 기업하기 좋은 산업·정주 여건을 바탕으로 기업의 입주와 투자가 이어지면서 법인지방소득세와 재산세 등 주요 군세 확보에 기여한 것으로 분석되고 있다. 김명식 진천군수는 “안정적인...",
+    "source_url": "https://cc.newdaily.co.kr/site/data/html/2026/11/28/2026112850058.html",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "이 대통령은 이날 강원 동해시 북평제2일반산업단지에서 열린 '동해 GS AI데이터센터 착공식'에 참석해 \"이... 클러스터 조성에도 나설 계획이다. 이날 행사에는 허태수 GS그룹 회장과 배경훈 부총리 겸...",
+    "source_url": "https://view.asiae.co.kr/article/2026112818382471254",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원특별자치도",
+    "dev_type": "산업단지",
+    "summary": "강원특별자치도는 28일 동해시 북평제2일반산업단지 내 사업 부지에서 아시아 최대 규모인 '동해 GS... AI 산업을 도정의 최우선 과제로 정하고, 지난 7월 동해시, GS와 '동해 AI데이터센터' 조성을 위한 업무협약(MOU)을...",
+    "source_url": "https://gw.newdaily.co.kr/site/data/html/2026/11/28/2026112850055.html",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "환경을 조성하는 데 앞장서고 있다. 이 대통령은 시장에 도착해 조은진 주문진수산시장 상인회장의 안내를... 이날 오전 동해시 북평제2일반산업단지에서는 GS AI 데이터센터 착공식이 열렸다. 정부의 '3대 메가프로젝트...",
+    "source_url": "https://www.cbci.co.kr/news/articleView.html?idxno=631613",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "강원도, 강릉시, KIST강릉분원은 지난 2024년 강릉과학산업단지 내에 '천연물 산업화 혁신센터 조성을 위한 업무협약'을 체결했다. 2030년까지 조성을 마친다는 내용으로 향후 강릉을 바이오 산업 핵심거점으로 육성시킨다는...",
+    "source_url": "https://www.mt.co.kr/politics/2026/11/28/2026112817195258829",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "옥계지구",
+    "dev_type": "산업단지",
+    "summary": "이어 “내년부터 이곳에 강원 천연물 산업화 혁신센터가 새롭게 조성될 것”이라며 연구개발(R&D)에서... 특구 대상지는 강릉과학산업단지, 강원경제자유구역 옥계지구, 지역 대학 2곳 등 약 2.8㎢ 규모다. KIST 강릉분원과...",
+    "source_url": "https://www.kukinews.com/article/view/kuk202611280014",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강릉시",
+    "dev_type": "산업단지",
+    "summary": "앞서 강원도와 강릉시, KIST는 2024년 6월 천연물 산업화 혁신센터 조성을 위한 업무협약을 체결했다. 센터는 강릉과학산업단지 내 KIST 강릉분원 부지에 들어설 예정이다. 우 지사는 센터 구축에 필요한 사업비가 내년도...",
+    "source_url": "https://www.mediapen.com/news/view/1140831",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'을... GS는 이날 AIDC 건설부터 운영, 산업 생태계 조성에 이르는 단계별 구축계획과 지역 상생 방안을 발표했다....",
+    "source_url": "https://www.etnews.com/20261128000032",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "28일 동해시 북평제2일반산업단지에서 열린 GS AI 데이터센터 착공식에는 정부와 지방자치단체, 산업계, 학계... 과기정통부는 내년 상반기 연구개발 수행기관과 기업, 산업 클러스터 조성 대상 지역을 공모할 계획이다....",
+    "source_url": "https://www.newswhoplus.com/news/articleView.html?idxno=75696",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "아시아 최대 규모로 조성하는 '동해 GS 인공지능(AI) 데이터센터' 착공식이 28일 동해시 북평제2일반산업단지 사업 부지에서 열렸다. 이날 착공식에는 이재명 대통령과 우상호 강원특별자치도지사, 배경훈 부총리 겸...",
+    "source_url": "https://www.goodnews1.com/news/articleView.html?idxno=466769",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "28일 강원특별자치도에 따르면 이날 오전 11시30분 동해시 북평제2일반산업단지 내에서 GS AI데이터센터... 내년 신규 사업으로 대규모 실증 테스트베드를 포함한 클러스터 조성 공모와 'AIDC 얼라이언스' 운영을 통해...",
+    "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498356",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "28일 강원도 동해시 북평제2일반산업단지에서 아시아 최대 규모로 조성되는 '동해 GS 인공지능(AI) 데이터센터' 착공식이 열렸다. 이날 행사에는 이재명 대통령과 우상호 강원특별자치도지사, 배경훈 부총리 겸...",
+    "source_url": "https://www.hidomin.com/news/articleView.html?idxno=731397",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "동해시",
+    "dev_type": "산업단지",
+    "summary": "최대 120조원 규모의 사업으로 동해안의 전력 생산 기반을 활용한 대규모 AI 인프라 조성과 지역경제 활성화가 추진된다. 28일 강원 동해시 북평제2일반산업단지에서 열린 GS AI 데이터센터 착공식에는 이재명 대통령과...",
+    "source_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888269",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "강원도",
+    "dev_type": "산업단지",
+    "summary": "과학기술정보통신부는 28일 강원도 동해시 북평제2산업단지 내 '동해 GS AI 데이터센터 착공식'에 참석해... 내년에는 AIDC 전후방 산업 육성을 위한 기술 개발과 대규모 실증 테스트베드를 포함한 클러스터 조성...",
+    "source_url": "https://www.livebiz.today/news/articleView.html?idxno=207015",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "이택구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "이날 장 대표와 당 지도부는 집회에 앞서 대전역을 찾아 대전역세권 개발사업의 정상화 방안을 논의했다. 장 대표와 이장우 대전시당위원장, 이택구 수석부위원장 등은 대전역 앞에서 정책 브리핑을 열고 민간개발 사업...",
+    "source_url": "https://news.tf.co.kr/read/national/2394575.htm",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "구리시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "갈매지구와 갈매역세권지구, 남양주 왕숙지구 등 주변 개발사업에 따른 교통량 증가에 대비해 광역교통망 확충도 요구할 계획이다. 철도 분야 주요 건의사항은 △지하철 8호선 사노역 신설 △서울 경전철 면목선 구리...",
+    "source_url": "https://www.news1.kr/local/gyeonggi/6369232",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "경북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "도시변화 대응과 미래 준비는 고속철도 상주역 개통에 대비한 역세권 개발 타당성 조사, 재해위험지구 정비, 도시재생 사업을 벌이고 2028년 개편 목표 시내버스 노선 재검토와 시민 정책참여 플랫폼, 대구·경북...",
+    "source_url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092364",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "대전",
+    "dev_type": "신도시",
+    "summary": "앞서 국민의힘 지도부는 이날 오전 대전역 동광장에서 역세권 개발사업 관련 정책 브리핑을 청취한 뒤 은행동에서 상인회 간담회를 가졌다. 장 대표는 민자개발 사업이 무산된 대전역세권과 관련해 혁신도시와 연계한...",
+    "source_url": "https://www.mk.co.kr/article/12220732",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "소제동",
+    "dev_type": "신도시",
+    "summary": "대전이 혁신도시로 지정된 뒤 6년간 이전한 공공기관이 없고, 역세권 개발 무산으로 소제동 철도관사촌 보존사업 등 주변 사업도 차질을 빚을 수 있다고 지적했다. 이장우 시당위원장은 대전시가 최고 72층을 허용하는 등...",
+    "source_url": "https://www.newscj.com/news/articleView.html?idxno=3452904",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "대전",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "\"대전은 행정·국방·과학의 중심지\" 장동혁 국민의힘 대표는 28일 민간 자본을 활용한 대전역세권 개발 사업이 무산된 데 대해 \"어떤 방식이 됐든 빨리 이곳이 제대로 개발돼서 대전의 경제를 살리고, 대전의 심장이 다시...",
+    "source_url": "http://www.metroseoul.co.kr/article/20261128500029",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "이택구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "국민의힘이 민간개발 무산으로 장기간 표류하고 있는 대전역세권 개발사업을 2차 공공기관 이전과 연계한 공영개발 방식 추진을 촉구했다. 장동혁 국민의힘 대표와 이장우 대전시당위원장, 이택구 대전시당 수석부위원장...",
+    "source_url": "https://www.news1.kr/local/daejeon-chungnam/6369128",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "대전",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "그러면서 \"그토록 기다렸던 대전 역세권 민자 개발마저 무산되면서 상권 확장에 대한 기대감까지 꺾였고, 원도심과 신도심의 격차가 더 벌어지는 것은 아닌지 불안감도 더 커지셨을 것\"이라며 \"이제 공공이 직접 흔들림...",
+    "source_url": "https://www.mt.co.kr/politics/2026/11/28/2026112813383985146",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "남양주",
+    "dev_type": "신도시",
+    "summary": "12월 첫째 주에는 남양주 3기 신도시를 포함해 전국에서 4215가구가 공급된다. 28일 부동산 전문 리서치업체 리얼투데이에 따르면 내주에는 오피스텔, 민간임대, 민간참여 공공분양을 포함해 전국 12개 단지, 4215가구가...",
+    "source_url": "https://www.jasm.co.kr/news/view/326792/?sc=Naver",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "충남",
+    "dev_type": "신도시",
+    "summary": "수도권에서는 실수요자들의 관심이 높은 3기 신도시 남양주 왕숙지구의 공공분양 물량이 공급되며 지방에서는 충남 천안과 전북 고창 등에서 대규모 아파트 단지가 청약 접수를 받는다. 26일 부동산 전문...",
+    "source_url": "https://www.g-enews.com/view.php?ud=2026112716084767052aa6f4cdad_1",
+    "pub_date": "2026-11-28"
+  },
+  {
+    "region": "고흥군",
+    "dev_type": "기타개발",
+    "summary": "[패트롤]고흥군-장흥군-영광군  에너지경제신문",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qWGpiM0tkXzY5YW9pRC1vM0pOa1hDVjBNdHpRcUdhb1c4blNnLXRHVXVTeEJON0RQQURpU25HQlZSOFVtR3NFX1IzLTRJT0lDdVNxYmlZU3ItTmc?oc=5",
     "pub_date": "2026-11-28"
   },
   {
@@ -1789,6 +2356,20 @@
     "dev_type": "교통망(GTX 등)",
     "summary": "고흥군 이장 500여 명, 우주선철도 국가계획 반영 촉구 결집  한국뉴스코리아",
     "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TVkYwbU5VWV9lYk10YVBROGplR2NySUR1T3RjYlY5OXlTLXVRQ0tnSGJPbGJpRTlhaldMR1RORGRXQ0dlRXVTeDVCSVJtNTViVnFNWnBxSWFMei1kYUhJSXAwcUZmZw?oc=5",
+    "pub_date": "2026-11-27"
+  },
+  {
+    "region": "울산",
+    "dev_type": "기타개발",
+    "summary": "3천억 원 규모 울산 상개산단 조성 계획 심의 통과  KBS 뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jckl5VEtZSW1FZ0pCRVg1b0RDMTRNWFBVeS1fbGt5M2piMUIySGZlWW80a0JjUFdidzYtYUhnUjhiYnV5VXVKSVJHbmxUSE1wTmJUajV1RGdSbnc?oc=5",
+    "pub_date": "2026-11-27"
+  },
+  {
+    "region": "진안군",
+    "dev_type": "산업단지",
+    "summary": "진안군, 산업단지 조성을 위한 첫걸음  전라매일",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vTXdaeDRnZl9YZVI5YXFGZ3RkNFFpTGhpZWc5T1JSTlc3VnhTRkh2a013WDI0WnlpSEo0ZjlabnZVc1czYXRYMVUtRHJob1UwS3lPaERlNmI0ejA2REhiQU5MZzhoaWYyRjZ2UWZ3?oc=5",
     "pub_date": "2026-11-27"
   },
   {
