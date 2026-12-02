@@ -1,5 +1,222 @@
 [
   {
+    "housing_name": "리센느",
+    "region": "확인 필요",
+    "summary": "영상 소개에 따르면 컴백을 앞둔 리센느는 빼곡한 일정으로 휴식 시간을 확보하기 어려운 상황이었다. 이후... 오랜 취업 준비 끝에 일자리를 얻은 사람, 아파트 청약에 당첨된 사람, 결혼 이후 내 집 마련에 성공한 사람...",
+    "source_url": "https://www.cbci.co.kr/news/articleView.html?idxno=632650",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "연제갤러리자이",
+    "region": "확인 필요",
+    "summary": "원자재 가격과 인건비 등 공사비 부담이 지속되면서 향후 공급되는 신규 아파트의 분양가 역시 상승 압력을... 앞서 진행된 청약에서도 탄탄한 관심을 확인했다. 한국부동산원 청약홈에 따르면 '연제갤러리자이'는 1순위...",
+    "source_url": "https://www.rcast.co.kr/news/articleView.html?idxno=32225",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "대우건설 컨소시엄",
+    "region": "경북도청신도시",
+    "summary": "경북도청신도시에서 약 10년 만에 민간분양 아파트 공급이 재개된다. 대우건설 컨소시엄이 공급하는 '경북도청 푸르지오 퍼스티온'은 신도시 2단계 첫 분양 단지로, 오는 7일부터 청약 일정을 시작한다. 견본주택에는...",
+    "source_url": "http://www.nongaek.com/news/articleView.html?idxno=97697",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "국민 10명 중 3명이 60세 이상",
+    "region": "확인 필요",
+    "summary": "관련 법령과 자격 요건에 따라 매매·상속·증여 등 재산권 행사가 가능하고, 일정 조건을 충족하면... 무주택자 우선공급 등으로 일반 아파트 청약에서 상대적으로 불리한 유주택 시니어층에게 분양형...",
+    "source_url": "http://www.beyondpost.co.kr/view.php?ud=202612021046257180205868f676_30",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "구리갈매역세권지구",
+    "region": "구리갈매역세권지구",
+    "summary": "구리갈매역세권지구 아파트 시장 전망은 어떤가요? 분양가상한제가 적용되면서 실수요자의 관심이 이어지고 있습니다. 올 1월 청약한 구리갈매역세권지구 A-4블록 공공분양은 평균 155.1대 1, 이달 초 1순위 접수를...",
+    "source_url": "https://www.rcast.co.kr/news/articleView.html?idxno=32223",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "다자녀",
+    "region": "서초구",
+    "summary": "장기복무 군인의 경우 청약에 상대적으로 유리한 데다 일정 요건을 충족하면 거주 지역과 관계없이 수도권 아파트에 청약할 수 있다는 점을 노렸다. 이들은 군인 11명의 청약통장을 사들였으며, 이를 통해 서울 서초구...",
+    "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=329443",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "경산시",
+    "region": "경산시",
+    "summary": "최근 분양한 '리첼 에듀포레 경산역'은 일반분양 201가구 모집에 청약 6건이 접수됐다. 계약을 마친 뒤 남은 물량이 미분양 통계에 반영되면 경산의 미분양 비율이 다시 2%를 넘을 수 있다. 다만 계약 이후 남은 물량이...",
+    "source_url": "https://www.hidomin.com/news/articleView.html?idxno=732074",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "나태준 현대ENG 대표",
+    "region": "대전",
+    "summary": "지난 1일 진행된 1순위 청약접수 결과 특별공급을 제외한 41가구 모집에 579건이 접수됐다. 전용 59·71·84... '대전도안 라온프라이빗' 이달 분양 예정 라온건설은 대전 서구 도안동에 조성되는 '대전도안 라온프라이빗...",
+    "source_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206607",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "더샵 천안라크원",
+    "region": "확인 필요",
+    "summary": "최다 청약 접수 건수를 기록했다. 한국부동산원 청약홈에 따르면 지난 1일 진행된 '더샵 천안라크원... 특히 성성호수 생활권에서 호수 조망을 누릴 수 있는 마지막 분양 단지라는 희소성이 부각됐으며...",
+    "source_url": "https://www.fnnews.com/news/202612021427244607",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "앞서 계약 개시 한 달 만에 분양이 완료된 1단지(589가구)와 합치면 총 1250가구 규모의 대단지 주거타운을 형성하게 된다. 오는 7~8일 특별공급을 시작으로 9일 1순위, 10일 2순위 청약 접수를 받는다. 당첨자 발표는...",
+    "source_url": "https://www.businessplus.kr/news/articleView.html?idxno=120838",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "LH",
+    "region": "확인 필요",
+    "summary": "청약접수 시간은 오전 10시에서 오후 5시까지이다. 병점복합타운 주복1블록 공공분양은 우수한 교통 여건과 생활 인프라, 직주근접 입지 등을 갖춰 수요자들의 관심을 받고 있다. 교통 환경은 지하철 1호선 병점역이...",
+    "source_url": "https://www.delighti.co.kr/news/articleView.html?idxno=126044",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "용인",
+    "summary": "특별공급 접수는 12월 7~8일 진행되며, 9일 1순위, 10일 2순위 청약이 이어진다. 당첨자는 16일 발표하고 정당계약은 28일부터 30일까지 진행한다. 동일토건 관계자는 \"1단지에 보내주신 성원에 힘입어 2단지까지...",
+    "source_url": "http://www.newstown.co.kr/news/articleView.html?idxno=724268",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "청약은 오는 7∼8일 특별공급을 시작으로 9일 1순위, 10일 2순위 순으로 진행된다. 당첨자 발표는 16일이며, 정당계약은 28일부터 30일까지 사흘간 체결한다. 입주는 2029년 5월로 예정돼 있다. 동일토건 관계자는 \"1단지에...",
+    "source_url": "https://www.joongangenews.com/news/articleView.html?idxno=568317",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "입주자모집공고는 11월 27일 게시됐으며, 청약 일정은 12월 7일부터 8일까지 특별공급 접수, 9일 1순위, 10일 2순위 청약을 진행한다. 당첨자 발표는 12월 16일이며, 정당계약은 28일부터 30일까지 체결된다. 동일토건...",
+    "source_url": "https://www.viva100.com/article/20261202501006",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "청약 당첨",
+    "region": "확인 필요",
+    "summary": "특별공급과 공공분양 등 청약 기회가 남아 있는 데다 해지하면 기존 가입 기간과 납입 실적도 사라지기 때문이다. 청약통장 가입에 따른 연말정산 소득공제 혜택도 놓칠 수 있다. 현재 총급여 7000만원 이하인...",
+    "source_url": "https://www.mk.co.kr/article/12223979",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "청약 일정은 7~8일 특별공급을 시작으로 9일 1순위, 10일 2순위 순으로 진행된다. 당첨자 발표는 16일이며 서류접수는 19~22일, 정당계약은 28~30일 진행한다. 주택형별 분양가는 △59㎡A 4억600만~4억4300만원 △59㎡B...",
+    "source_url": "http://www.finomy.com/news/articleView.html?idxno=268638",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "건설업계",
+    "region": "확인 필요",
+    "summary": "한국부동산원 청약홈에 따르면 지난 1일 진행된 1순위 청약 결과, 특별공급을 제외한 일반공급 871세대 모집에 총 4723건이 접수돼 평균 5.4대 1의 경쟁률을 기록했다. '더샵 천안라크원'은 지하 2층~지상 최고 37층, 10개...",
+    "source_url": "https://www.wsobi.com/news/articleView.html?idxno=400036",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "보행로부터 평면",
+    "region": "확인 필요",
+    "summary": "청약은 12월 7일 특별공급, 8일 1순위, 9일 2순위 순으로 진행되며 24단지(7BL) 당첨자는 15일 발표한다. 당첨자 발표일이 다른 단지에는 일반공급 기준 최대 3번까지 청약할 수 있으며, 16단지(6BL)·24단지(7BL)는 둘 중 한...",
+    "source_url": "https://www.geconomy.co.kr/news/article.html?no=326345",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "지방 분양시장",
+    "region": "확인 필요",
+    "summary": "아파트는 지하 2층~지상 최고 27층, 36개 동이다. 단지별로는 △16단지(6BL) 818가구 △24단지(7BL) 648가구 △26단지(8BL) 218가구 △28단지(11BL) 507가구다. 12월 7일 특별공급을 시작으로 8일 1순위 청약을…",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301036337380159",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "군인",
+    "region": "확인 필요",
+    "summary": "군인과 다자녀 가구 등을 상대로 청약통장과 청약 자격을 거래한 일당이 무더기로 경찰에 붙잡혔다. 부정... 부정 당첨된 39채 중 다자녀 특별공급 물량은 28채(71.8%)에 달했다. ﻿가장 고가는 동작구의 한 84㎡(약...",
+    "source_url": "https://www.seoul.co.kr/news/society/2026/12/02/20261202012001?wlog_tag3=naver",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "군인",
+    "region": "확인 필요",
+    "summary": "저희가 돈을 대고 아버님은 자격을 대서 이걸 나중에 수익을 나누자는 거죠.\" 인스타그램에선 '다자녀에게 정부 지원금을 대출해 준다' 게시물을 올려, 다자녀 특별공급 청약 대상자를 유인하기도 합니다. 경찰이...",
+    "source_url": "https://imnews.imbc.com/replay/2026/nw2500/article/6870168_36989.html",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "인천",
+    "region": "인천",
+    "summary": "대한 무순위 접수를 받을 예정이다. 같은 시기 경기 시흥거모와 안산신길2 공공주택지구에서 공급된 엘에이치 공공분양도 일부 주택형이 대거 청약 미달됐다. 시흥거모 S-1블록의 전용 84㎡는 일반공급 175가구에...",
+    "source_url": "https://www.hani.co.kr/arti/economy/property/1290198.html",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "태영건설",
+    "region": "확인 필요",
+    "summary": "해당 단지는 오늘(2일) 청약 당첨자 발표를 진행하며, 2030년 2월 입주를 목표로 사업을 추진하고 있다. 태영건설 관계자는 “지난해부터 공공공사를 중심으로 수주 경쟁력을 강화해 온 만큼, 앞으로도 주요 공공사업과...",
+    "source_url": "https://www.hankyung.com/article/202612024997O",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "힐스테이트 오송레이크센트럴 2단지",
+    "region": "확인 필요",
+    "summary": "당첨자 발표는 4일이며, 당첨 여부는 한국부동산원 청약홈에서 확인할 수 있다. 분양 조건은 계약금 5%로, 1차 계약금은 500만원이다. 나머지 계약금은 계약일로부터 14일 이내에 납부하면 된다. 중도금 60%는 전액...",
+    "source_url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316758",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "계약금 1",
+    "region": "경기도",
+    "summary": "한국부동산원 청약홈 기준 651실 모집에 3,788명이 청약해 평균 5.81대 1, 최고 32대 1의 경쟁률을 기록했다.... 전매제한 기간은 당첨자 발표일로부터 6개월이다. 견본주택은 경기도 안산시 단원구 고잔동 일에 마련돼...",
+    "source_url": "https://www.dt.co.kr/article/12098489?ref=naver",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "현대엔지니어링",
+    "region": "청주시",
+    "summary": "현대엔지니어링은 오는 4일 힐스테이트 오송레이크센트럴 2단지의 당첨자를 발표하고 5일 정당계약을 진행할 예정이다. 당첨 여부는 한국부동산원 청약홈에서 확인할 수 있다. 청주시 흥덕구 오송읍 연제리 일원에...",
+    "source_url": "http://www.beyondpost.co.kr/view.php?ud=202612021101326612205868f676_30",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "포스코이앤씨",
+    "region": "확인 필요",
+    "summary": "청약은 오는 12월 1일부터 2일까지 이틀간 진행하며, 당첨자는 12월 3일에 발표하고 정당계약은 12월 4~5일까지 한다. 만 19세 이상이면 청약통장 유무, 주택 소유 여부, 소득·자산 요건과 관계없이 청약할 수 있고...",
+    "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=153923",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "한신더휴",
+    "region": "부천",
+    "summary": "부천 거주자 접수는 5건(18.5%)뿐이다. 미달 15가구는 2일 2순위 청약을 받는다. 당첨자 발표는 왕숙·소사가 8일, 고양이 9일이다. [스트레이트뉴스 박정은 기자]",
+    "source_url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316714",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "청약홈 분양정보 분양 30건 접수기간",
+    "region": "확인 필요",
+    "summary": "청약홈 분양정보 분양 30건 접수기간·당첨발표·계약기간｜2026년 12월 02일 내집마련 일정 한눈에  민심뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUdpclJNRl9FY1A1SDJteWR5WTR0UEdZdDdPcDJ0ZHFLWDB5RTVKQ3hVWThHYXZXV21mVTF3bnExSzJjNnVkUEpHMXFQbGRlSy1laFZhcVRpdm5iSVp5Wmp0T25TUHo5V2l0TkZn?oc=5",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "대우건설 컨소시엄",
+    "region": "경북도청신도시",
+    "summary": "대우건설 컨소시엄, 경북도청신도시 10년 만의 민간분양…청약 7일 시작  논객닷컴",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTjhYS0NWT3F0aGNvTER3UE9tcDRUV2NDdmw3bTJORXhpdXMxaHM5a1NvV29qVkZPdVU3LUQyZXBkNVdudDgzOFFKb0RNbFRmMG96cHFkbmdpQWs4Y3lJSmJJYTR1N3gtV3Q40gFrQVVfeXFMTVhOOFhLQ1ZPcXRoY29MRHdQT21wNFRXY0N2bDdtMk5FeGl1czFoczlrU29Xb2pWRk91VTctRDJlcGQ1V250ODM4UUpvRE1sVGYwb3pwcWRuZ2lBazhjeUlKYklhNHU3eC1XdDg?oc=5",
+    "pub_date": "2026-12-02"
+  },
+  {
+    "housing_name": "군인",
+    "region": "확인 필요",
+    "summary": "군인·다자녀 꼬드겨‥특별 공급 부정청약  MBC 뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fVVpCTVVrR0NxLWFwUnhmaXppc0lDa2w5OGV2blVlbERpSG5TdkhrRnRrV0VOVnppLXhSSVdEdUhjSmMxWDYtdUZNQVc2bTFZN19CUEM1bEtDY3pITzhTUm9MamIwYzZjb2w3RjN6dm1FLUdBN2FjUNIBeEFVX3lxTE5DNUFBdjUzMVJnZGtQNEFYU3dHQlhyR095b0FMVGRieEE2VXFfT1JsdkowWTJEaWZXRElBbmd5VEQxZ0dMV2hNREZncl9qS25rdHd2ZFFJWkRpSnZLM1YyQWhkbXNGV2dqemZIa0Y5d3Q3X0taTHloVA?oc=5",
+    "pub_date": "2026-12-02"
+  },
+  {
     "housing_name": "영주 가흥동 7년 만에 새 아파트",
     "region": "경북",
     "summary": "| 스마트비즈 = 최형호 기자 | 경북 영주시 가흥동에서 7년 만에 신규 아파트 공급이 이뤄지는 가운데 '트리븐 가흥'이 청약 일정에 돌입한다. 견본주택 개관 이후 사흘간 8000여 명이 방문한 것으로 집계되면서 지역...",
@@ -130,6 +347,13 @@
     "region": "확인 필요",
     "summary": "다자녀·장기복무 군인 청약통장 매입…419억원대 부정 청약 적발  더시사법률",
     "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wd0R2OHlfb196T2tkaEJUOEU4T3FaV091azZsbVZGQmxvcXVoMXJNWE1lblJjVWdXUm9kaTZ2MlY0VmFHYWlGSHg5aDYxRjNMekJpTERoeFZRR2c?oc=5",
+    "pub_date": "2026-12-01"
+  },
+  {
+    "housing_name": "일광 더 에스",
+    "region": "확인 필요",
+    "summary": "일광 더 에스, 7일 특별공급… 청약 일정 돌입  www.dt.co.kr",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fR29aYlM1dzZrMjBmNnpHR0dUcXhYSFZFdzA4V2RUaXhVcXVna05hcGtSZnpMNjY1cW80a2pJaGU3QU91VHVQVXN4Mkx3QQ?oc=5",
     "pub_date": "2026-12-01"
   },
   {
