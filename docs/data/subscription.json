@@ -1,5 +1,208 @@
 [
   {
+    "housing_name": "디에이치 반포124",
+    "region": "확인 필요",
+    "summary": "서울시가 공개한 장애인 특별공급 안내를 보면 인터넷 청약 접수는 28일, 당첨자 발표는 내년 1월 7일로 잡혔다. 모두 예정일로, 최종 접수 일정과 분양가는 입주자 모집공고에서 확인할 수 있다. 당초 기관추천...",
+    "source_url": "https://www.jemin.com/news/articleView.html?idxno=849753",
+    "pub_date": "2026-12-04"
+  },
+  {
+    "housing_name": "청약홈 분양정보 오늘 뜬 분양",
+    "region": "확인 필요",
+    "summary": "청약홈 분양정보 오늘 뜬 분양·임대 23건｜접수·당첨·계약 일정 확인 (2026년 12월 04일)  민심뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZUFiYjNtYjI3c1lRMWc3VTQwY2JuVV9SSkxEM1ZUSGVWS24yYjVwQ3h3a1pIc28xalFmQnlFaFU2eGVkWVEyVnllT0FIQ0NxNndlQWNyUUtWdnZDM1BWQXl2S3BlZWNnVXh2WEVB?oc=5",
+    "pub_date": "2026-12-04"
+  },
+  {
+    "housing_name": "3기 신도시",
+    "region": "인천",
+    "summary": "3기 신도시, 청약 전 꼭 따져볼 것은? 3기 신도시는 지역별 교통 여건이 다르다. 3기 신도시 주요 지역의... ○ 학교와 상업시설도 확인해야 연합뉴스의 지난달 13일 인천 계양 사전점검 현장 보도에서는 신축 아파트의...",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16292773",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "SK하이닉스 출근길 100m",
+    "region": "용인시",
+    "summary": "신규 아파트 공급도 이어지고 있다. 라온건설은 4일 용인시 처인구 원삼면 용인반도체클러스터... 청약 일정은 산업단지 특별공급과 일반공급으로 나뉜다. 산업단지 특별공급을 포함한 특별공급 접수는 14~15일 진행된다....",
+    "source_url": "https://www.smartbizn.com/news/articleView.html?idxno=161477",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "60세 이상 인구 1",
+    "region": "확인 필요",
+    "summary": "또한 일정 기준을 갖추면 주택연금을 활용해 노후 생활자금을 조달하거나 입주 자격을 갖춘 수요자에게 전·월세로 임대할 수도 있어 거주 기능과 자산 가치를 함께 확보할 수 있다. 일반 아파트 청약 시장에 비해...",
+    "source_url": "https://www.apnews.kr/news/articleView.html?idxno=3053794",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "홈플러스 인수 나선 더와이즈그룹",
+    "region": "대구",
+    "summary": "수도권 지식산업센터 개발을 중심으로 사세를 확장하다 이후 아파트, 주상복합 등 주거시설로 사업 영역을... 2019년 대구 달서구에서 선보인 주상복합 '빌리브 스카이'는 평균 청약 경쟁률 135 대 1을 기록했지만 상업시설...",
+    "source_url": "https://bizhankook.com/articles/homeplus-the-wise-group-performance.html",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "한신공영",
+    "region": "확인 필요",
+    "summary": "공급한 아파트 2개 단지가 평균 두 자릿수 청약 경쟁률을 기록하며 청약 접수를 마쳤다. 3일 분양업계에... 두 단지는 이달 당첨자 발표를 시작으로 후속 분양 일정에 들어간다. 왕숙 한신더휴 센텀은 오는 8일...",
+    "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1431704",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "대명건설",
+    "region": "위례",
+    "summary": "분양 일정에 돌입한다고 3일 밝혔다. ▲ 에르노 플레이스 위례 조감도 최근 3040세대를 중심으로 실거주 목적의 주택 수요가 이어지는 가운데, 아파트를 대체할 수 있는 주거형 오피스텔에 대한 관심도 높아지고 있다....",
+    "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571330815872",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "대우건설",
+    "region": "확인 필요",
+    "summary": "청라 피크원 푸르지오는 지난해 7월 청약에서 1056실 모집에 2518건이 접수됐다. 전 타입 청약을 마감했으며, 분양 관계자에 따르면 올해 3월 계약을 모두 마쳤다. 청라국제업무단지에는 하나금융그룹...",
+    "source_url": "https://www.fntimes.com/html/view.php?ud=202612031545191068b372994c95_18",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "DL이앤씨",
+    "region": "고양시",
+    "summary": "98대 1의 경쟁률을 기록하며 청약 접수를 마감했다고 3일 밝혔다. 지난 1~2일간 더샵 일산센트로 공식... 나머지 297가구는 내년 초 일반분양으로 공급될 예정이다. 견본주택은 경기 고양시 덕양구 동산동 일원에...",
+    "source_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206658",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "건설업계",
+    "region": "확인 필요",
+    "summary": "장기일반민간임대주택은 청약 접수를 마감했다. 또한 쌍용건설은 2027년 신입사원을 채용한다. 롯데건설은... 나머지 297세대는 2027년 초 일반분양으로 공급될 예정이다. 타입별로는 84㎡A형 149세대, 84㎡B형 80세대로...",
+    "source_url": "https://www.wsobi.com/news/articleView.html?idxno=400108",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "사천선인 한림풀에버",
+    "region": "확인 필요",
+    "summary": "방문객들은 주택형별 내부 구조와 수납공간, 분양가 및 자금 조달 조건 등을 살펴봤다. 견본주택을 찾은 한... 청약은 한국부동산원 청약홈에서 접수한다. 12월 7일 특별공급을 시작으로 8일 일반공급 1순위, 9일 2순위...",
+    "source_url": "https://edu.donga.com/news/articleView.html?idxno=114237",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "용인시",
+    "summary": "청약은 오는 7~8일 특별공급을 시작으로 9일 1순위, 10일 2순위 순으로 진행한다. 당첨자는 16일 발표하며 계약은 28~30일 사흘간 진행한다. 견본주택은 용인시 수지구 동천동 일대에 마련된다. 입주 예정 시기는 2029년...",
+    "source_url": "https://www.globalepic.co.kr/view.php?ud=2026120316225951623fd0362e7_29",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 오는 14~15일 이틀간 특별공급을 시작으로 16일 1순위, 17일 2순위 접수를 진행한다. 산업단지 내 공급 주택으로 거주지 제한 없이 전국에서 청약이 가능하며, 비규제지역에 해당해 청약 요건을 충족한...",
+    "source_url": "https://www.fnnews.com/news/202612031558214106",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "용인시",
+    "summary": "청약은 12월 7~8일 특별공급을 시작으로 9일 1순위, 10일 2순위 순으로 진행된다. 당첨자는 16일 발표하며 서류 접수는 19~22일, 정당계약은 28~30일 진행된다. 견본주택은 용인시 수지구 동천동 855번지 일대에 마련된다....",
+    "source_url": "https://www.newspim.com/news/view/20261203001155",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "세종국가시범도시 첫 분양",
+    "region": "세종국가시범도시",
+    "summary": "다음 주 7일 특별공급을 시작으로 청약이 이어진다. 견본주택에서는 스마트서비스를 체험할 수 있다. 견본주택 앞에서 순찰로봇이 방문객을 맞으며 실내에는 스마트리빙존에 들어설 유상 생활서비스 공간...",
+    "source_url": "https://www.sidae.com/article/2026120315323988305",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "청약 일정은 12월 7~8일 특별공급, 9일 1순위, 10일 2순위 순으로 진행된다. 당첨자는 16일 발표한다. 전체 공급 물량 중 특별공급은 572세대, 일반공급은 89세대다. 특히 산업단지 종사자 대상 특별공급 물량이...",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261203/135136117/2",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "확인 필요",
+    "summary": "◆ 7~8일 특별공급…16일 당첨자 발표 청약은 오는 7일부터 8일까지 특별공급을 시작으로 9일 1순위, 10일 2순위 접수가 진행된다. 당첨자 발표는 16일이며, 정당계약은 28일부터 30일까지 사흘간 실시된다. 견본주택은...",
+    "source_url": "https://www.newstnt.com/news/articleView.html?idxno=732111",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "용인",
+    "summary": "청약 일정은 이달 14~15일 특별공급을 시작으로 16일 1순위, 17일 2순위 순으로 진행된다. 당첨자 발표는 23일이며 정당계약은 내년 1월 4~6일로 예정됐다. 단지가 들어서는 용인반도체클러스터 일반산업단지에는...",
+    "source_url": "https://sateconomy.co.kr/news/view/1065572622017699",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "용인시",
+    "summary": "용인시 산업단지 입주기업 종사자로서 용인시에 주택이 없고 특별공급 당첨 이력이 없는 만 19세 이상이면 거주지와 청약통장 가입 여부와 관계없이 신청할 수 있다. 1순위 청약은 12월 16일, 2순위는 17일이다....",
+    "source_url": "https://www.lawissue.co.kr/view.php?ud=20261203094431105067191f6c6e_12",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "경기도",
+    "summary": "산업단지 종사자 특별공급은 청약통장 없이 산단 입주기업 종사자 중 자격요건을 충족하고 확인서를 발급받은 경우에만 신청할 수 있다. 견본주택은 경기도 용인시 수지구 동천동 855에 마련된다.",
+    "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447808",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "용인시",
+    "summary": "7~8일 특별공급, 9일 1순위 청약 돌입 용인 반도체클러스터 동일하이빌 파크밸리 2단지_투시도 동일토건이 경기 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D1-2블록에 조성되는 '용인반도체클러스터...",
+    "source_url": "http://www.metroseoul.co.kr/article/20261203500061",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "용인시",
+    "summary": "'산업단지 특별공급' 대상자는 용인시 산업단지 입주기업 종사자로, 용인시에 주택을 소유하지 않고 특별공급에 당첨된 사실이 없는 만 19세 이상이라면 거주지 및 청약통장 가입 여부와 관계없이 신청할 수 있다....",
+    "source_url": "https://www.econovill.com/news/articleView.html?idxno=759361",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 오는 14~15일 이틀간 특별공급을 시작으로 16일 1순위, 17일 2순위 순으로 진행된다. 당첨자 발표는 23일이며, 정당계약은 내년 1월 4일부터 6일까지 사흘간 실시한다. 전체 물량의 30%는 '산업단지 특별공급'으로...",
+    "source_url": "https://www.businessplus.kr/news/articleView.html?idxno=120848",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동탄 아크메르 95",
+    "region": "화성특례시",
+    "summary": "수도권 무주택세대구성원 대상…당첨자 발표 10일 경기 화성특례시 동탄구의 아크메르 동탄 95와 99가 잔여 553가구에 대한 무순위(사후) 청약을 받는다. 접수는 오는 7일 청약홈에서 오전 9시부터 오후 5시 30분까지...",
+    "source_url": "https://www.vegannews.co.kr/news/article.html?no=415730",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "대명건설",
+    "region": "송파구",
+    "summary": "사업을 통해 축적한 공간 설계와 서비스 노하우를 주거시설에 접목한다는 구상이다. 견본주택은 서울 송파구 풍납동 391-8번지에 마련한다. 청약은 오는 9~10일 진행하며 당첨자 발표는 15일, 계약은 16~17일이다.",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/12/03/2026120301154.html",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "청약홈 분양정보 당첨 발표",
+    "region": "확인 필요",
+    "summary": "청약홈 분양정보 당첨 발표·계약 기간 언제? 3건 요약｜2026년 12월 03일 청약 일정 타이밍  민심뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Q2Q4YURJWDM0SXVQeDdmX2RNS1Zic2gyTDd6aDJJUUZxZC1Gc2xNLVhOdGtEU0tILUk5dlB3YWFEZWwybEpVdEd3NWlFaWJSU2xEYnVxOTVMZUE3blJ2UGgxMFdyVEQ3TmVxZjJB?oc=5",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "동일토건",
+    "region": "용인",
+    "summary": "동일토건, '용인 동일하이빌 파크밸리 2단지' 4일 견본주택 개관  KB Think",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Qb0xQZDhDMTA5NkFZdkpuU3Y3MUJySWd6T0hZUlBYTnFZZTNRUUxSemNtMkQ2czNoQTI1cHNlQzZnZ1BpTEhkUlZWblFQNFRiVUc1X1ZkNW1SdVFva3E0VmtGUngzZExQVTVVN3QtU3ZWQQ?oc=5",
+    "pub_date": "2026-12-03"
+  },
+  {
+    "housing_name": "라온건설",
+    "region": "확인 필요",
+    "summary": "라온건설, '용인반도체클러스터 라온프라이빗 파크원' 4일 견본주택 개관…14일부터 청약  비즈니스플러스",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xbXIyTkd2QzkwNy02YTI4bzZKamtKTzRGUVV5eUNCaGU5MXVYNlJzcmRmX0loSnBLLV9hTTRCd05SMkZQeWNsT1R2d2dXVzNSRHh2R0g4bFhXUjZrVDJEbXBubk1RYS12dnFhWFNB?oc=5",
+    "pub_date": "2026-12-03"
+  },
+  {
     "housing_name": "리센느",
     "region": "확인 필요",
     "summary": "영상 소개에 따르면 컴백을 앞둔 리센느는 빼곡한 일정으로 휴식 시간을 확보하기 어려운 상황이었다. 이후... 오랜 취업 준비 끝에 일자리를 얻은 사람, 아파트 청약에 당첨된 사람, 결혼 이후 내 집 마련에 성공한 사람...",
