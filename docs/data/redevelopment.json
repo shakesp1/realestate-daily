@@ -1,6 +1,70 @@
 [
   {
     "zone_name": "정비구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "이후 조합설립인가와 사업시행계획인가, 관리처분계획인가 등을 거쳐 사업을 추진한다. 주낙영 경주시장은 \"이번 정비구역 지정이 북천마을 일대의 주거환경을 개선하는 계기가 될 수 있도록 후속 절차에 필요한...",
+    "source_url": "https://www.segye.com/newsView/20261207507255?OutUrl=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "미아7구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "또 지난 1995년 10월에는 관리처분계획인가가 이뤄졌다. 당초 사업은 자력재개발 방식으로 추진됐다. 자력재개발은 토지소유자가 스스로 주택을 건설하거나 정비하는 방식과 달리 기존 사업계획에 따라 환지를...",
+    "source_url": "https://www.arunews.com/news/articleView.html?idxno=70422",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "연지2구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "심판원은 ▲조합이 2017년 6월 재개발 주택 중 일부를 임대주택으로 공급한다며 관리처분인가계획을 받았고 ▲2018년 7~8월 세무서와 지자체에 임대사업자로 등록했으며 ▲2019년 6월 임대주택을 인수하기로 한 부산시가...",
+    "source_url": "https://www.tfmedia.co.kr/news/article.html?no=209526",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "앞으로 소유자 과반수 동의를 거쳐 조합설립, 사업시행계획인가, 관리처분계획인가 등 절차를 밟는다. 주낙영 시장은 \"이번 정비구역 지정이 북천마을 일대 주거환경을 개선하는 계기가 될 수 있도록 지원하겠다\"고...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261207035600053?input=1195m",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "해당 사업은 2014년 정비구역으로 지정됐으며, 2018년 사업시행계획인가와 2021년 관리처분계획인가를 거쳤다. 이후 2025년 5월 착공 신고가 이뤄졌다. 【 청년일보=임재인 기자 】 대우건설 현장 임직원들이 김장 김치를...",
+    "source_url": "https://www.youthdaily.co.kr/news/article.html?no=230855",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "향후 토지등소유자 과반수의 동의를 통한 조합설립추진위원회 구성을 시작으로 조합설립인가, 사업시행계획인가, 관리처분계획인가 등 후속 절차가 진행될 예정이다. 주낙영 경주시장은 “이번 정비구역 지정이...",
+    "source_url": "https://biz.heraldcorp.com/article/10960641?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "마천5구역",
+    "region": "송파구",
+    "stage": "관리처분계획인가",
+    "summary": "정비사업은 조합 총회, 관리처분인가, 이주·철거를 거쳐 착공하는 만큼 실제 매출 인식까지 시차가 생긴다. 관련 공시로는 9월 30일 낸 기타 경영사항 자율공시가 함께 표시됐다. 마천5구역은 서울 송파구 마천동 일대...",
+    "source_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891073",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "미아7구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "미아7구역, 자력재개발→관리처분 방식 재개발로 전환  한국주택경제신문",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Wko2cmdSZ3ZXTmszbzRISFRlYjZSUEQzN3VjaWk3WFFrUjMtbmI4T2prWk9MUUVQUERSTGpjMlJybHpNWjJCZzRRcTJmcU54Ykl4ekJRc2NTdjBsejNMaURqRDBEUi1q?oc=5",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "zone_name": "정비구역",
     "region": "경주시",
     "stage": "관리처분계획인가",
     "summary": "사업은 앞으로 조합설립추진위원회 구성과 조합설립인가를 거쳐 사업시행계획인가, 관리처분계획인가 등 단계별 절차를 밟게 된다. 추진위원회 구성에는 토지등소유자 과반수의 동의가 필요하다. 다만 정비구역 지정은...",
@@ -29,6 +93,78 @@
     "stage": "관리처분계획인가",
     "summary": "통상 정비사업은 시공사 선정 이후 사업시행계획인가와 관리처분계획인가, 이주·철거를 거쳐 착공에 들어간다. 소규모 단지라 공사 기간은 상대적으로 짧을 수 있지만 이 같은 인허가 절차를 고려하면 입주까지는...",
     "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2027350",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "이후 조합설립인가와 사업시행계획인가, 관리처분계획인가 등을 거쳐 사업을 추진한다. 주낙영 경주시장은 \"이번 정비구역 지정이 북천마을 일대의 주거환경을 개선하는 계기가 될 수 있도록 후속 절차에 필요한...",
+    "source_url": "https://www.nocutnews.co.kr/news/6617730?utm_source=naver&utm_medium=article&utm_campaign=20261206223129",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "앞으로 토지등소유자 과반수 동의를 통한 조합설립추진위원회 구성을 시작으로 조합설립인가, 사업시행계획인가, 관리처분계획인가 등 단계별 후속 절차가 진행될 예정이다. 주낙영 경주시장은 \"이번 정비구역 지정이...",
+    "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2027578",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "앞으로 토지 등 소유자 과반수의 동의를 받아 조합설립추진위원회를 구성하고, 조합설립인가와 사업시행계획인가, 관리처분계획인가 등 후속 절차를 진행할 예정이다. 주낙영 경주시장은 \"이번 정비구역 지정이...",
+    "source_url": "https://www.news1.kr/local/daegu-gyeongbuk/6377623",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "재개발사업은 향후 토지 등 소유자 과반수의 동의를 얻어 조합설립추진위원회를 구성한 뒤 조합설립인가와 사업시행계획인가, 관리처분계획인가 등의 절차를 밟게 된다. 경주시는 이번 정비구역 지정을 계기로...",
+    "source_url": "https://www.eroun.net/news/articleView.html?idxno=97724",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "향후 토지등소유자 과반수 동의를 얻어 조합설립추진위원회를 구성한 뒤 조합설립인가와 사업시행계획인가, 관리처분계획인가 등 후속 절차가 본격화한다. 주낙영 경주시장은 \"이번 정비구역 지정이 북천마을 일대의...",
+    "source_url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093217",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "향후 토지등소유자 과반수의 동의를 통한 조합설립추진위원회 구성을 시작으로 조합설립인가, 사업시행계획인가, 관리처분계획인가 등 후속 절차가 진행될 예정이다. 주낙영 시장은 \"이번 정비구역 지정이 북천마을...",
+    "source_url": "https://www.dkilbo.com/news/articleView.html?idxno=563329",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "동천동",
+    "stage": "관리처분계획인가",
+    "summary": "향후 토지 등 소유자 과반수 동의를 거쳐 조합설립추진위원회를 구성하고 조합설립인가, 사업시행계획인가, 관리처분계획인가 등 후속 절차를 추진할 계획이다. 주낙영 경주시장은 \"이번 정비구역 지정이 북천마을의...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3773564",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "경주시",
+    "stage": "관리처분계획인가",
+    "summary": "향후 토지등소유자 과반수 동의를 통한 조합설립추진위원회 구성을 시작으로 조합설립인가, 사업시행계획인가, 관리처분계획인가 등 후속 절차를 순차적으로 진행할 계획이다. 주낙영 경주시장은 “이번 정비구역...",
+    "source_url": "https://www.kbmaeil.com/article/20261206500175",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "zone_name": "신당8구역",
+    "region": "신당동",
+    "stage": "관리처분계획인가",
+    "summary": "이 가운데 신당8구역은 관리처분인가 단계로 사업 진척도가 가장 높다. 신당9구역은 조합설립인가를 받은 후 사업시행인가 절차를 밟고 있으며 신당10구역은 시공사 선정을 마치고 사업시행인가를 준비하고 있다....",
+    "source_url": "https://www.etoday.co.kr/news/view/2657138",
     "pub_date": "2026-12-06"
   },
   {

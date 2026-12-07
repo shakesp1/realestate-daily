@@ -1,5 +1,908 @@
 [
   {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "광명시 제공 광명시가 광명시흥 3기 신도시 개발 부지에 추진하는 5만 석 규모 돔구장을 연중 운영이 가능한 K... 시는 프로구단이 없는 지역 여건을 대형 공연 유치에 활용할 계획입니다. 특정 구단의 정규시즌 홈경기...",
+    "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085816",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "행복도시",
+    "dev_type": "신도시",
+    "summary": "참석자들은 행복도시 건설 경험을 알라타우 신도시 개발에 적용할 방안을 논의했다. 행복도시의 인프라와 체계적인 도시계획이 알라타우 개발에 중요한 참고자료가 될 것이라는 평가도 나왔다. 이어 열린 고위급...",
+    "source_url": "https://news.tf.co.kr/read/economy/2397692.htm",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "공공주택지구 사업시행자가 토지 확보와 보상을 진행하는 만큼, 돔구장 건립을 신도시 개발계획과 연계하면 개별적으로 토지를 사들이는 데 드는 시간과 행정 부담을 줄일 수 있다고 광명시는 설명했다. 5만석...",
+    "source_url": "https://www.seoul.co.kr/news/publicnews/2026/12/07/20261207500016?wlog_tag3=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "군포",
+    "dev_type": "신도시",
+    "summary": "이민근 안산시장이 지난 4일 발표된 제5차 국가철도망 구축계획 공청회안에 안산 관련 4개 노선이 반영된 데... 신분당선 연장은 한국토지주택공사(LH)가 참여하는 의왕·군포·안산 3기 신도시 개발사업과 연계해 추진...",
+    "source_url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69007",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "인천",
+    "dev_type": "신도시",
+    "summary": "그리고 지난달 국토교통부가 철도지하화통합개발 종합계획안에 인천역~온수역 전 구간을 담으면서 비로소... 재개발·재건축 같은 정비사업마저 제자리걸음을 했다. 사람과 상권이 신도시로 빠져나가는 사이 경인선...",
+    "source_url": "https://www.kyeonggi.com/article/20261206580181",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "대구",
+    "dev_type": "신도시",
+    "summary": "기술개발 사업’에 착수했다. 2030년까지 총사업비 4207억 원을 투입한다. 신도시인 수성 알파시티를... 시스템도 개발할 계획이다. 지난달 대구 AX위원회를 출범시켜 자동차 부품과 기계·금속 등 주력 제조업의 AI 전환...",
+    "source_url": "https://www.donga.com/news/Society/article/all/20261206/135151291/2",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "밀양시",
+    "dev_type": "산업단지",
+    "summary": "미래성장산업 분야에서는 나노 융합국가산업단지 공공폐수처리시설 3단계 사업비 87억 5000만 원이... 특화단지 조성 3억 5000만 원, 푸드테크 연구지원센터 구축 1억 2600만 원 등이 반영됐다. 재난·안전 분야에서는...",
+    "source_url": "https://www.news1.kr/local/busan-gyeongnam/6378311",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경북",
+    "dev_type": "산업단지",
+    "summary": "경북 영천시의 금호일반산업단지 조성사업비가 50% 이상 증가했다. 산업용지 부족 문제를 해결하기 위해 추진한 사업으로 산업단지계획 승인 당시보다 약 233억원 늘었다. 토지보상과 문화재 조사 등으로 사업이...",
+    "source_url": "https://www.g-enews.com/view.php?ud=202612070810569074f7ba87f45b_1",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "완주군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "군은 입주 기업의 물류비 절감과 도로 혼잡 완화, 탄소 배출 감소는 물론 수소특화 국가산업단지 조성과 첨단 제조기업 유치에도 도움이 될 것으로 기대하고 있다. 군은 연내 국가철도망 구축계획 확정·고시 이후...",
+    "source_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96782",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남",
+    "dev_type": "산업단지",
+    "summary": "지난달 23일 찾은 전남 영암군 대불국가산업단지 복합문화센터는 그림을 그리거나 요가 수업을 듣는... 각국 근로자들이 자국 음식을 만들어 먹으며 교류할 수 있는 공유주방 조성도 계획하고 있다. 지게차 교육에...",
+    "source_url": "https://www.sedaily.com/article/20123557?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "천안시",
+    "dev_type": "산업단지",
+    "summary": "천안시는 산업단지 밖 지식산업센터의 입주 가능 업종을 확대한 이후 입주율이 3.8%p 상승하며 공실 해소에... 환경을 조성하고 지역경제 활성화에 보탬이 되겠다\"고 말했다. ◇ 천안시, 겨울철 부실시공·안전사고 예방...",
+    "source_url": "https://www.sisajournal.com/news/articleView.html?idxno=396521",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경상남도",
+    "dev_type": "산업단지",
+    "summary": "경남도는 가로수길 공영주차장 조성, 방위·원자력 융합 국가산업단지 조성, 중앙대로 센트럴파크 조성사업, 경상남도 체육회관 건립, 창원 구산해양관광단지 정상화 등 5건의 현안을 안건으로 상정하고 창원특례시의...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774325",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "천안시",
+    "dev_type": "산업단지",
+    "summary": "천안시(시장 장기수)가 산업단지 밖 지식산업센터의 입주 가능 업종을 전격 확대한 이후 전체 입주율이 3.8%p... 적극 발굴·정비해 기업하기 좋은 환경을 조성하고 지역경제 활성화에 실질적인 보탬이 되겠다는 뜻을 전했다.",
+    "source_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518183",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "부산시",
+    "dev_type": "산업단지",
+    "summary": "부산시는 관내 도시개발사업과 산업단지 조성사업의 적정 과세 여부를 지속적으로 점검하고 다른 지방자치단체에도 이번 세무조사 기법을 공유할 방침이다. 김성기 부산시 행정부시장은 \"세무조사 전문성을 강화해...",
+    "source_url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197581",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "집현동",
+    "dev_type": "산업단지",
+    "summary": "세종시는 산업단지 조성과 함께 기술력을 보유한 벤처기업 창업과 유치에 총력을 기울이고 있다. 세종시와 세종테크노파크는 7일 오전 집현동 세종IT타워에서 조상호 세종시장 등이 참석한 가운데 ‘세종 행정수도 완성...",
+    "source_url": "https://www.naeil.com/news/read/611471?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명",
+    "dev_type": "기타개발",
+    "summary": "산업 분야에서는 국가첨단전략산업 바이오특화단지 조성에 속도를 낸다. 2029년 개원을 목표로 공사가 진행 중인 800병상 규모의 시흥배곧서울대병원에 이어 내년에는 시흥서울대치과병원이 착공을 앞두고 있다....",
+    "source_url": "https://www.hg-times.com/news/articleView.html?idxno=307657",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "익산~완주산단 12.2㎞ 단선철도…수소특화 국가산업단지 조성·첨단 제조기업 유치에도 도움 아주경제=완주=김한호 기자 hanho21@ajunews.com 전북 완주산업단지를 직접 연결하는 ‘국가식품클러스터 인입선’ 사업이...",
+    "source_url": "https://www.ajunews.com/view/20261207112015137",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "의성읍",
+    "dev_type": "산업단지",
+    "summary": "이어 지난 9월 30일에는 의성읍 철파리 일원에 총사업비 416억여 원을 들인 '의성 바이오밸리 일반산업단지'(22만5844㎡) 조성을 마무리했다. 이는 2024년 '세포배양식품 규제자유특구' 지정에 이어 연구개발(R&D), 실증, 대량...",
+    "source_url": "https://www.thebk.co.kr/news/articleView.html?idxno=313275",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "밀양시",
+    "dev_type": "산업단지",
+    "summary": "나노융합국가산업단지 공공폐수처리시설 3단계 사업에도 87억5000만원이 반영됐다. 사회기반시설과 정주... 다목적체육관 조성사업과 삼문동 종합사회복지관을 활용한 노인복합문화공간 조성사업 등 신축형과...",
+    "source_url": "https://view.asiae.co.kr/article/2026120711170032368",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "밀양시",
+    "dev_type": "기타개발",
+    "summary": "8억 원, 스마트 과수원 특화단지 조성 3.5억 원, 농업 근로자 기숙사 건립 10.8억 원 등이 반영됐다. 이를 통해 농업 경쟁력 강화와 지역산업 맞춤형 전문인력 양성이 추진된다. (밀양/국제뉴스) 밀양시청 전경. (사진...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774238",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "청주시",
+    "dev_type": "산업단지",
+    "summary": "청주시 흥덕구 오송읍 공북리 일원에서 조성 중인 오송 바이오산업단지는 총면적이 28만2008㎡이며, 투입 사업비는 1300억 원이다. 전체 산업시설용지 규모는 19만9708㎡다. 이번 공급에서 제외된 5필지, 11만1962㎡는...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774180",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "제주도",
+    "dev_type": "산업단지",
+    "summary": "제주특별자치도가 '하원테크노캠퍼스 도시첨단산업단지 조성사업'에 대한 환경영향평가 기간 불법 공사를 했다는 의혹이 제기됐다. 제주도는 절차상 문제가 없다는 입장이다. 정의당 제주도당과 제주녹색당, 시민단체...",
+    "source_url": "https://www.news1.kr/local/jeju/6378180",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경남",
+    "dev_type": "산업단지",
+    "summary": "주요 사업으로는 국립 밀양무형유산원 건립 159억5000만원, 나노융합국가산업단지 공공폐수처리시설... 밀양 부북면 고속도로 교량 아래 테니스장 조성 경남 밀양시가 고속도로 교량 하부 유휴부지를 활용해 시민...",
+    "source_url": "https://www.kukinews.com/article/view/kuk202612070070",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주통합특별시",
+    "dev_type": "산업단지",
+    "summary": "클러스터 조성과 기업 투자 유치에 나섰다. 민형배 시장은 7일 전남광주통합특별시 광주청사에서 브리핑을... 산업단지 내 기업 배치는 정부와 기업이 협의 중이며, 입주협약 날짜는 공개되지 않았다. ■ 삼성 출신 주은기...",
+    "source_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518189",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "창원시",
+    "dev_type": "산업단지",
+    "summary": "경남도와 창원시가 마창대교 재구조화와 창원 방위·원자력 융합 국가산업단지 조성, 중앙대로 센트럴파크 등 주요 현안 해결을 위해 공동 대응에 나섰다. 그동안 양 기관의 추진 방식에 차이가 있었거나 사업이 장기간...",
+    "source_url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556719",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광주",
+    "dev_type": "기타개발",
+    "summary": "한편 NHN클라우드는 인공지능 중심 산업융합 집적단지 조성사업의 클라우드 인프라 구축·운영 사업자로 선정돼 2023년부터 광주 첨단3지구 국가 AI데이터센터를 운영하고 있다. 국가 AI데이터센터는 기업과 대학...",
+    "source_url": "https://www.nocutnews.co.kr/news/6617920?utm_source=naver&utm_medium=article&utm_campaign=20261207110435",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "충남",
+    "dev_type": "산업단지",
+    "summary": "충남 천안시는 산업단지 밖 지식산업센터의 입주 가능 업종을 확대한 이후 입주율이 3.8%p 상승하며 공실... 규제 개선 과제를 적극 발굴·정비해 기업하기 좋은 환경을 조성하고 지역경제 활성화에 보탬이 되겠다\"고 말했다.",
+    "source_url": "https://www.nocutnews.co.kr/news/6617919?utm_source=naver&utm_medium=article&utm_campaign=20261207110236",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "이 단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 공동주택용지에 들어선다. 단지 내부는 전용 59㎡A와 84㎡A에 4베이 판상형 구조를 적용하고, 84㎡A에는 알파룸을 배치했다. 59㎡B와 71㎡B는...",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003898341",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "고창읍",
+    "dev_type": "산업단지",
+    "summary": "'고창 데시앙'은 고창읍 덕산지구 2·3블록에 지하 2층~지상 18층, 총 13개 동, 총 888세대 규모로 조성된다.... 인근 고창신활력산업단지에서는 삼성전자가 3,500억원을 들여 스마트허브단지를 짓고 있다. 분양...",
+    "source_url": "https://magazine.hankyung.com/business/article/202612073645b",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "의정부",
+    "dev_type": "산업단지",
+    "summary": "또한 캠프 카일과 캠프 레드클라우드 등 반환공여지에 대한 산업입지 규제를 개선하고 산업단지 조성을 위한 실질적인 개발 기반을 마련과 청년과 신혼부부를 위한 행복주택 중심 등의 공급 방안을 결의안에 담았다. 이번...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774040",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "부산시",
+    "dev_type": "산업단지",
+    "summary": "기장군 산업단지 입주기업 8곳에는 총 1387㎾ 규모의 태양광 설비를 보급한다. 부산시는 이들 기업의... 허브 조성 방안을 논의했다고 7일 밝혔다. 회의에는 조상진 부산시의회 건설교통위원장을 비롯해 위원회 소속...",
+    "source_url": "http://www.iminju.net/news/articleView.html?idxno=173669",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "천안시",
+    "dev_type": "산업단지",
+    "summary": "천안시 제공 천안시가 산업단지 밖 지식산업센터의 입주 가능 업종을 확대한 이후 입주율이 3.8%p 상승하며... 과제를 적극 발굴·정비해 기업하기 좋은 환경을 조성하고 지역경제 활성화에 보탬이 되겠다\"고 말했다. 천안=",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1197754",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "완주군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "철도 인프라 확충은 완주군이 역점적으로 추진하는 수소특화 국가산업단지 조성과 첨단 제조기업 유치에도 긍정적인 영향을 미칠 것으로 군은 전망하고 있다. 군은 국가철도망 구축계획 확정·고시 이후...",
+    "source_url": "https://www.newspim.com/news/view/20261207000508",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "울산시",
+    "dev_type": "산업단지",
+    "summary": "대표적인 협력 사업은 SK텔레콤 등이 울산·미포국가산업단지에 조성 중인 ‘SK AI 데이터센터’다. 에너지 분야에서는 SK가스가 추진하는 액화천연가스(LNG) 기반 사업인 울산GPS(LPG·LNG 복합발전소)...",
+    "source_url": "https://www.seoul.co.kr/news/publicnews/2026/12/07/20261207500061?wlog_tag3=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 공동주택용지에 들어선다. 분양가 상한제가 적용된다. 넉넉한 주차공간과 조경면적이 약 7090㎡로 대지면적의 27.62%를 차지한다.",
+    "source_url": "https://www.fnnews.com/news/202612071039505158",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "평화경제특구",
+    "dev_type": "산업단지",
+    "summary": "첫째, 기업 투자와 산업단지 조성을 통한 지역경제 활성화다. 특구 개발계획에 따라 산업시설과 기업 입주 기반이 마련되면 국내외 기업의 투자 유치와 신규 사업 발굴을 기대할 수 있다. 특히 첨단기술, 정보통신, 물류...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774136",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "남동구",
+    "dev_type": "산업단지",
+    "summary": "또한 공공부지와 산업단지 건물 옥상을 활용해 동별 시민발전소를 조성하고, 주민들이 발전사업에 직접 참여할 수 있는 협력체계를 마련해야 한다고 주장했다. 이동형 국민솔라인천협동조합 상임이사는...",
+    "source_url": "https://www.livesnews.com/news/article.html?no=66745",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "해남군",
+    "dev_type": "기타개발",
+    "summary": "주요 사업으로는 농식품 기후변화대응센터 조성 50억원과 유기농산업 복합서비스 지원단지 조성 사업 7억 7,000만원, 스마트 원예단지 기반 조성 14억 4,000만원을 비롯해 어촌뉴딜 30억 9,000만원, 어란진항 신항개발사업...",
+    "source_url": "https://biz.heraldcorp.com/article/10961039?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "학성동",
+    "dev_type": "산업단지",
+    "summary": "시는 옛 원주역 활용 포럼과 청년 참여형 산업단지 해커톤을 연다. ▌ 60년 묵은 구도심 그늘 걷고 전국 최고... 학성문화공원 조성, 골목상권 환경 정비, 소방도로 개설, 생활 기반 시설 개선, 광명경로당 신축 등을...",
+    "source_url": "http://www.weeklytoday.com/news/articleView.html?idxno=804734",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "부산시",
+    "dev_type": "산업단지",
+    "summary": "이번 사업은 기장군 산업단지 입주기업의 전기요금 부담 완화와 RE100 이행 지원에도 도움이 될 전망이다.... 환경을 조성할 방침이다. 도시가스가 공급되지 않는 에너지 취약지역에는 기존 태양광 설비와 연계해...",
+    "source_url": "https://www.fnnews.com/news/202612071022569454",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 공동주택용지에 들어선다. 산업시설과 주거시설이 함께 조성되는 만큼 반도체 산업 종사자와 관련 기업 근무자들의 직주근접 주거지로도...",
+    "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511581",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "아산시",
+    "dev_type": "산업단지",
+    "summary": "지난 2022년 5월 설립돼 아산시 탕정면에 소재한 건설 안전 분야 전문기업인 한성건설안전컨설팅은 음봉일반산업단지 공업용수 시설공사를 비롯해 신정호 키즈가든 및 하늘길 조성공사, 탕정 복합커뮤니티센터 건립사업...",
+    "source_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518160",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광주",
+    "dev_type": "기타개발",
+    "summary": "과학기술정보통신부와 광주광역시가 추진한 인공지능 중심 산업융합 집적단지 조성 사업의 하나로 지어진 시설로, 2023년 10월 정식 운영에 들어갔다. 기업·연구기관·대학 등의 AI 연구개발에 고성능 컴퓨팅 자원을...",
+    "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305316",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광주",
+    "dev_type": "기타개발",
+    "summary": "과학기술정보통신부와 광주광역시가 추진한‘AI 중심 산업융합 집적단지 조성 사업’의 일환으로 조성됐으며, 인공지능산업융합사업단(AICA)이 국내 AI 기업과 대학, 연구기관 등에 GPU 자원을 지원하는 데 쓰인다....",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070958119900182",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "경북 북부권에는 중부권 동서횡단철도의 조기 착공, 영주 첨단베어링 국가산업단지의 성공적인 조성, 기회발전특구 지정 등 지역 경제의 미래가 걸린 핵심 과제가 산적해 있다. 또한, 인구 감소와 고령화로 어려움을 겪는...",
+    "source_url": "https://www.viva100.com/article/20261207500275",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "제주도",
+    "dev_type": "산업단지",
+    "summary": "허브로 조성하는 사업을 추진하면서 환경영향평가 협의 절차가 마무리되기도 전에 기존 건축물을 철거했다고 지적했다. 그 근거로 올해 10월 발간된 '하원테크노캠퍼스 도시첨단산업단지 지정(변경) 및 실시계획인가...",
+    "source_url": "https://www.newsjeju.net/news/articleView.html?idxno=429420",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "밀양시",
+    "dev_type": "산업단지",
+    "summary": "파크골프장 조성사업 기본 및 실시설계 발주처 : 밀양시 낙찰사 : 건화 금액 : 6억880만원 사업명 : 양원... 의성바이오밸리일반산업단지 진입도로개설 기본 및 실시설계 낙찰사 : 유신,해동,일신 금액 : 8억3,396만원...",
+    "source_url": "http://www.engdaily.com/news/articleView.html?idxno=24078",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주통합특별시",
+    "dev_type": "산업단지",
+    "summary": "전남광주통합특별시는 빛그린국가산업단지 내 '청정대기산업 클러스터 조성사업'을 반도체산업 중심으로 재편해 본격 추진한다고 지난 6일 밝혔다. 사업비 380억원과 운영비 전액을 국비로 충당하는 이 사업은 약 3만...",
+    "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2027706",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강서구",
+    "dev_type": "산업단지",
+    "summary": "지난달 25일 부산 강서구 녹산국가산업단지에 있는 선박용 전력기기 전문기업 케이티이(KTE) 본사. 약 2만5000㎡ 부지에 조성된 공장 내부로 들어서자 수십 개의 계기판과 차단기가 장착된 대형 배전반이 길게 늘어서...",
+    "source_url": "https://www.hankyung.com/article/202612061919i",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "울산",
+    "dev_type": "산업단지",
+    "summary": "주요 안건은 울산·미포국가산업단지에 조성 중인 인공지능(AI) 데이터센터와 액화천연가스(LNG) 기반 에너지 사업, 제조업의 AI 전환 등이다. 시는 데이터센터 운영에 필요한 전력 공급시설 확충과 관련 기업 유치에...",
+    "source_url": "https://www.mhns.co.kr/news/articleView.html?idxno=771818",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주시",
+    "dev_type": "기타개발",
+    "summary": "7일 전남광주시에 따르면 빛그린국가산업단에 오는 2029년까지 모두 380억 원을 들여 '청정대기산업 클러스터 조성 사업'을 추진한다. 약 3만㎡ 부지에 연면적 7616㎡ 규모다. 이 산업 단지는 대기배출 4·5종 중소사업장과...",
+    "source_url": "https://news.tf.co.kr/read/national/2397513.htm",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 공동주택용지에 들어선다. 산업시설과 주거시설이 함께 조성되는 만큼 반도체 산업 종사자와 관련 기업 근무자들의 주거 수요도 청약 대상...",
+    "source_url": "https://news.tf.co.kr/read/economy/2397491.htm",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "원주시",
+    "dev_type": "산업단지",
+    "summary": "12일 청년·주민·전문가 70여명 참여…안전·문화·교통 개선 논의 강원 원주시는 오는 12일 원주미래산업진흥원에서 청년들이 일하고 머물고 싶은 산업단지 조성을 위한 '청년디자인리빙랩 해커톤'을 연다. 청년 노동자와...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261207047900062?input=1195m",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "충남",
+    "dev_type": "산업단지",
+    "summary": "충남 천안시가 산업단지 밖 지식산업센터 입주 가능 업종 확대 이후 입주율이 3.8%p 상승하며 공실 해소에... 개선 과제를 적극 발굴·정비해 기업하기 좋은 환경을 조성하고 지역경제 활성화에 보탬이 되겠다\"고 말했다.",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003898131",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "수원",
+    "dev_type": "신도시",
+    "summary": "최현덕 남양주시장은 왕숙 신도시 내 도시첨단산업단지 조성과 수도권광역급행철도(GTX)-B 노선 연계 광역 교통 거점 구축에 시정 역량을 집중하고 있으며, 이재준 수원시장은 첨단 반도체·바이오 연구개발(R&D)...",
+    "source_url": "https://hbnpress.com/news/view/1065570821913069",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강원특별자치도",
+    "dev_type": "산업단지",
+    "summary": "성매매 집결지의 변신…원주 학성동, 도시재생 대상 원주시, 청년이 일하고 머물고 싶은 산업단지 조성 강원특별자치도 원주시가 지역사회 중심의 자살예방 안전망 구축과 위기가구 지원체계 강화 등의 성과를...",
+    "source_url": "https://www.sisajournal.com/news/articleView.html?idxno=396508",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "대덕구",
+    "dev_type": "산업단지",
+    "summary": "대덕연구개발특구와 산업단지, 국제과학비즈니스벨트 등 지역의 강점을 활용한 차별화된 유치 전략을... 물 산업 클러스터 주변 지역을 비롯한 추가 활용 가능 부지를 조사하고, 기반 시설 조성 비용과 개발제한구역 해제...",
+    "source_url": "http://www.gocj.net/news/articleView.html?idxno=155181",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "청주시",
+    "dev_type": "산업단지",
+    "summary": "조성사업은 흥덕구 옥산읍 미호강 일대를 중심으로 오창·옥산·오송을 연결하는 교통망을 확충하는 사업이다. 미호강 일대에 교량을 신설해 지역 간 이동 편의를 높이고, 오창테크노폴리스와 국사일반산업단지 등...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120700783.html",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "반여동",
+    "dev_type": "산업단지",
+    "summary": "산업단지 조성이 진척될수록 인근에 일자리와 주거를 연결하는 배후 주거지의 역할도 커질 전망이다. 대규모 공원 조성을 통한 주거환경 개선도 기대된다. 명장공원 민간공원조성 특례사업은 부산시민공원보다 약 1....",
+    "source_url": "https://edu.donga.com/news/articleView.html?idxno=114280",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "부산시",
+    "dev_type": "산업단지",
+    "summary": "시는 도시개발과 산업단지 조성사업 등에도 활용할 수 있도록 전국 지자체와 과세기법을 공유할 방침이다. 김성기 부산시 행정부시장은 “세무조사 전문성을 강화해 성실납세자가 불이익을 받지 않는 공평한 세정환경을...",
+    "source_url": "https://www.kmib.co.kr/article/20261207500090",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "사천시",
+    "dev_type": "기타개발",
+    "summary": "사천시 일대 우주항공산업 일자리의 배후 주거단지로 조성하는 선인지구에 처음으로 들어서는 아파트라 지역 수요자 관심이 쏠린다. 다만 이 단지 분양가가 사천시 일대 역대 최고 수준이라는 점이 청약 발목을...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120700764.html",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "부천",
+    "dev_type": "산업단지",
+    "summary": "부천 대장 제2도시첨단산업단지에는 1조3038억원을 투입해 인공지능(AI) 자율비행과 도심항공교통(UAM) 관제 기술을 연구하는 미래항공 모빌리티 R&D센터를 조성한다. 2030년 5월 가동이 목표인 이곳에는 대한항공과...",
+    "source_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890955",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주시",
+    "dev_type": "산업단지",
+    "summary": "전남광주통합특별시가 반도체 대기오염 저감기술 산업거점을 조성합니다. 빛그린국가산업단지에 들어설 예정인 거점 시설은 반도체 공정에서 발생하는 대기오염물질과 악취를 줄이는 기술을 개발·실증하는...",
+    "source_url": "https://www.ikbc.co.kr/article/view/kbc202612070008",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내 공동주택용지에 들어선다. 공공택지에 공급하는 민영주택으로 분양가상한제가 적용된다. 비규제지역으로 전국에서 청약할 수 있지만...",
+    "source_url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421485",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "기장군",
+    "dev_type": "산업단지",
+    "summary": "태양광 127곳(2531㎾), 태양열 10곳(60㎡), 지열 3곳(52.5㎾) 규모로 조성된다. 이를 통해 연간 339만㎾h의 에너지를 생산하고 온실가스 1561tCO₂를 감축할 것으로 전망된다. 특히 기장군 산업단지 입주기업 8곳에는 총…",
+    "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1432678",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광주",
+    "dev_type": "기타개발",
+    "summary": "NHN클라우드는 인공지능 중심 산업융합 집적단지 조성사업에서 클라우드 인프라 구축·운영 사업자로 선정됐다. 2023년부터 광주 첨단3지구에 구축한 국가 AI데이터센터는 기업과 대학, 연구기관 등의 AI 연구개발을...",
+    "source_url": "http://www.gjdream.com/news/articleView.html?idxno=674929",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "울산시",
+    "dev_type": "기타개발",
+    "summary": "또 SK에너지와 제조 인공지능 전환(AX) 산업도시 조성을 위해 실증단지 구축사업에 함께 힘을 모으고 있다. 시는 이들 투자 사업이 신속히 추진될 수 있도록 기업별 전담공무원 지원 체계를 바탕으로 투자 상담부터 인...",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897701",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "원주시",
+    "dev_type": "산업단지",
+    "summary": "조성된 지 반세기가 넘은 원주 우산산업단지와 태장농공단지를 청년이 머무는 공간으로 바꾸기 위해 현장 노동자와 주민이 직접 아이디어를 낸다. 원주시는 오는 12일 원주미래산업진흥원에서 '2026 문화선도산단...",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003897878",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "치유특구",
+    "dev_type": "산업단지",
+    "summary": "사진=당진시 제공 당진시가 도비도·난지도 치유특구 조성을 위한 용도지역 변경 안건이 국토교통부... 시는 지난 4일 석문국가산업단지 내 ㈜프라코 당진공장을 방문해 화재안전 실태조사 진행 상황을 점검했다. 이번...",
+    "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1432631",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주시",
+    "dev_type": "산업단지",
+    "summary": "전남광주시, 반도체 대기오염 저감 실증시설 조성…'29년 완공 목표 전남광주통합특별시가 반도체 공정에서 발생하는 대기오염물질과 악취를 줄이기 위한 산업 실증시설을 조성한다. 통합시는 빛그린국가산업단지에...",
+    "source_url": "https://www.esgeconomy.com/news/articleView.html?idxno=17661",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "반도체 산업단지 조성에 따른 기업 입주와 고용 확대는 주변 주택시장의 새로운 수요 창출 요인으로 꼽힌다. 특히 이 단지는 SK하이닉스가 조성 중인 용인 반도체클러스터 일반산업단지 내에 들어서는 만큼...",
+    "source_url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306599",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "산업단지",
+    "summary": "성수석 이천시장은 반도체 특화 산업단지 인프라 확충과 지역 고유의 도자·농업 자원을 결합한 체류형... 거점 조성에 시정의 무게를 두고 있다. 이번 K-브랜드지수 경기도 지자체장 부문은 오프라인 수치가 미반영된...",
+    "source_url": "https://www.socialvalue.kr/news/view/1065570730344092",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "천안시",
+    "dev_type": "산업단지",
+    "summary": "◇ 천안시 지식산업센터, 업종 확대 후 입주율 상승 천안시가 산업단지 밖 지식산업센터의 입주 가능 업종을... 이미화 허가과장은 \"앞으로도 규제 개선 과제를 발굴해 기업하기 좋은 환경을 조성하고 지역경제 활성화에...",
+    "source_url": "https://daily.hankooki.com/news/articleView.html?idxno=1432622",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "용인",
+    "dev_type": "산업단지",
+    "summary": "수도권 중심의 반도체 산업 입지에 대해서는 기반시설 조성 과정에서 발생하는 지역 간 갈등과 사업 지연 문제를 지적했다. 2019년 발표된 용인 반도체 산업단지도 용수 공급과 변전소 설치 등 기반시설 문제로 추진에...",
+    "source_url": "http://www.newsprime.co.kr/news/article.html?no=757941",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "거주인구",
+    "dev_type": "산업단지",
+    "summary": "약 335만㎡ 부지에 1만8000가구, 예상 거주인구 4만3000여 명 규모로 조성된다. 지난 10월 20일에는 이재명 대통령이 현장을 방문해 기반시설 구축을 주문했다. 앞서 8월에는 75만7457㎡ 규모의 계양AX파크 산업단지계획이...",
+    "source_url": "https://www.newspim.com/news/view/20261204001035",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "인천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "시는 이번 반영을 실질적인 착공으로 이어지기 위해 ▲일자리와 주거가 결합된 역세권 개발을 통한 서울권 통근·장래 철도 이용 수요 확보 ▲사업비 절감과 운영 효율화를 통한 경제성(B/C) 제고 방안 마련 등 세부...",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003898522",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "포천시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "△역세권 개발을 통한 통근 및 철도 이용 수요 확보 △사업비 절감과 운영 효율화를 통한 경제성 향상 등 구체적인 방안을 마련해 사업 추진에 속도를 낸다는 방침이다. 또한 민간투자사업 연계 방안도 다각도로 검토...",
+    "source_url": "https://www.eroun.net/news/articleView.html?idxno=97830",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "충북혁신도시",
+    "dev_type": "신도시",
+    "summary": "아울러 충북혁신도시 공공기관 2차 이전 유치와 역세권 개발 등 연계 사업도 선제적으로 구상해 미래 100년 성장 동력을 다져 달라고 주문했다. ​조 군수는 지난 1일 시작된 '중부 4군 공동장사시설' 건립 후보지 재공모와...",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1197817",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "충북혁신도시",
+    "dev_type": "신도시",
+    "summary": "아울러 충북혁신도시 공공기관 2차 이전 유치와 역세권 개발 등 연계 사업도 선제적으로 구상해 미래 100년 성장 동력을 다져 달라고 주문했다. 조 군수는 지난 1일 시작된 '중부 4군 공동장사시설' 건립 후보지 재공모와...",
+    "source_url": "https://www.daejonilbo.com/news/articleView.html?idxno=2318989",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "포천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "포천시는 역세권 개발과 배후지역 개발을 통해 서울권 통근 수요와 장래 철도 이용 수요를 확보하고, 사업비 절감 및 운영 효율화로 비용 대비 편익(B/C)을 높인다는 계획이다. 셋째, 관계 지자체와의 협력이다. 인천과...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774228",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "금천구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "대규모 재개발이 어려웠던 서울 저층 빌라촌의 아파트로의 변신이 속도가 붙고 있다. 서울에서... 금천구 석수역세권 모아타운 역시 사업 절차 병행을 통해 기간을 단축한 사례다. 이미 조합이 설립된 3개 구역의...",
+    "source_url": "https://biz.heraldcorp.com/article/10961152?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "서울",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 창동·상계에서 청량리·상봉을 거쳐 경기 구리시로 이어지는 동북권 개발축이 확대되고 있다.... 구리 공공택지 4만3000가구···신규 분양 잇따라 구리갈매역세권 공공주택지구는 약 79만7000㎡ 부지에 6320가구...",
+    "source_url": "http://www.weeklytoday.com/news/articleView.html?idxno=804766",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "포천시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "포천시는 이번 ‘추가검토사업’ 반영을 실질적인 착공으로 연결하기 위해, △일자리와 주거가 결합된 역세권개발을 통한 서울권 통근수요 및 장래 철도 이용수요 확보 △사업비 절감 및 운영 효율화를 통한 경제성(B...",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071056578050210",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "일자리·주거를 결합하는 역세권개발로 서울권 통근수요와 장래 철도 이용수요를 확보하고, 사업비를 줄이고 운영을 효율화해 경제성(B/C)을 높일 방안을 마련한다. 국토교통부와 경기도 등과 협력하면서...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774167",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "포천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "포천시는 이번 '추가검토사업' 반영을 실질적인 착공으로 연결하기 위해, △일자리와 주거가 결합된 역세권개발을 통한 서울권 통근수요 및 장래 철도 이용수요 확보 △사업비 절감 및 운영 효율화를 통한 경제성(B/C)...",
+    "source_url": "http://www.weeklytoday.com/news/articleView.html?idxno=804740",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "전북 고창군 덕산지구 2·3블록에서는 전북개발공사 시행, 태영건설 컨소시엄 시공의 ‘고창 데시앙’이... 우미건설도 경기 구리시 구리갈매역세권지구에서 ‘구리갈매역세권 우미린 더 시그니처’를 선보인다....",
+    "source_url": "https://www.fnnews.com/news/202612070921069242",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "서울",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "경기 구리시에서도 공공택지 개발이 이어지고 있다. 구리갈매역세권 공공주택지구는 약 79만7000㎡ 부지에 6320가구, 1만5295명 규모로 계획됐다. 기존 구리갈매지구와 합치면 약 1만6000가구 규모의 주거지가 형성될...",
+    "source_url": "http://www.newslock.co.kr/news/articleView.html?idxno=141881",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "도시개발사업지다. 고창남초·고창중·강호항공고가 도보 거리에 있고, 고창군청·하나로마트·고창전통시장·고창병원 등 생활 인프라도 가깝다. 우미건설은 경기도 구리시 구리갈매역세권에서 ‘구리갈매역세권...",
+    "source_url": "https://www.seoul.co.kr/news/economy/estate/2026/12/07/20261207500037?wlog_tag3=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "홍천군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "'홍천 역세권 개발사업 기본구상 용역 착수보고회' 열려 강원 홍천군이 용문~홍천 광역철도 건설에 맞춰 철도역 주변을 지역 성장 거점으로 육성하기 위한 개발 구상에 나섰다. 7일 홍천군에 따르면 이날 '홍천 역세권...",
+    "source_url": "https://news.tf.co.kr/read/national/2397525.htm",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "홍천군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "7일 홍천군에 따르면 홍천 역세권 개발사업 기본구상 용역 착수 보고회가 이날 군청에서 열렸다. 보고회에는 신영재 군수와 박형철 부군수, 실·과장 등 31명이 참석해 용역의 방향과 추진 전략을 논의했다. 용역은 양덕원과...",
+    "source_url": "https://www.fnnews.com/news/202612070957197177",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "포천시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "포천시는 역세권 개발을 통해 일자리와 주거가 결합된 생활·경제 거점을 조성하고, 서울권 통근 수요와 장래 철도 이용 수요를 확보한다는 방침이다. 사업비 절감과 운영 효율화 방안도 마련해 경제성 분석의 핵심...",
+    "source_url": "https://www.wikitree.co.kr/articles/1180932",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "군포",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "대우건설 역시 오는 12일 총회가 예정된 목동8단지를 비롯해 신월시영아파트 재건축사업과 경기 군포 금정역 역세권 재개발사업의 시공권까지 확보하면 연간 실적이 8조원대로 올라선다. 업계 관계자는 \"올해...",
+    "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572968931423",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "홍천군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "뉴데일리 이달수 기자 = 홍천군이 용문~홍천 광역철도 건설에 발맞춰 역세권 개발의 기본 방향과 추진 전략 마련에 착수했다. 강원 홍천군은 7일 신영재 홍천군수, 박형철 부군수를 비롯한 국 실 과장 및 관계자 등 31명이...",
+    "source_url": "https://gw.newdaily.co.kr/site/data/html/2026/12/07/2026120750066.html",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "충북혁신도시",
+    "dev_type": "신도시",
+    "summary": "역세권 개발과 충북혁신도시 공공기관 2차 이전 유치 등 철도와 연계할 사업을 미리 구상해 미래 100년의 성장 동력을 다질 것도 주문했다. '중부 4군 공동장사시설' 건립 후보지는 지난 1일부터 재공모에 들어갔다. 조...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3774009",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "구리갈매역세권지구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울과 맞닿은 구리에서는 대규모 공공택지 개발이 추진되고 있다. 구리갈매역세권지구 6320가구를 비롯해 지난 10월 신규 택지 후보지로 발표된 구리건원지구 1만4600가구, 지난해 12월 지구 지정된 구리토평2지구...",
+    "source_url": "https://www.gpkorea.com/news/articleView.html?idxno=149378",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "서울",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 동북권의 개발 흐름은 경기 구리로도 이어지고 있다. 구리갈매역세권 공공주택지구는 약 79만7000㎡ 부지에 6320가구를 공급하는 사업이다. 기존 구리갈매지구와 연계하면 약 1만6000가구 규모의 주거권역이 형성될...",
+    "source_url": "https://www.asiatime.co.kr/article/20261207500061",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전북",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "전북 고창에서는 전북개발공사가 시행하고 태영건설 컨소시엄이 시공하는 '고창 데시앙'이 분양 중이다.... 경기 구리시 구리갈매역세권에서는 우미건설의 '구리갈매역세권 우미린 더 시그니처'가 공급된다. 지하...",
+    "source_url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371391",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "은평구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "입찰=이번 주 입찰은 서울 은평구 독바위역세권 재개발 사업시행자(조합)이 오는 10일 2차 입찰을 마감한다. 지난 2차 현장설명회(현설)에 현대건설, 호반건설, 코오롱글로벌, HJ중공업 등 4개 건설사가 참석했다....",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612060950348610110",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "평택",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "평택~부발선과 경강선 확충, GTX-D 등 광역철도망 구축과 신둔도예촌 역세권 개발 역시 이천의 미래를 좌우할 주요 현안이다. 철도는 이동수단인 동시에 기업과 인재를 연결하고 도시의 경제적 활동 반경을 넓히는 성장...",
+    "source_url": "http://www.beyondpost.co.kr/view.php?ud=2026120615352710384c878f8fa1_30",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "서울시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "시는 수서역세권에 기업 입주 공간인 '로봇벤처타운'(2030년 6월)과 종합지원시설인 '서울로봇테크센터'(2031년... 테스트필드의 실증 기능을 이들 시설과 연계해 AI·소프트웨어 기업과 로봇 제조기업이 공동으로 개발한...",
+    "source_url": "https://www.irobotnews.com/news/articleView.html?idxno=49971",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "양구군",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "특히 지역성장과는 특수상황지역 등 지역발전 종합계획 수립과 추진을 비롯해 인구정책, 고향사랑기부제, 역세권 개발, 에너지 정책 등을 담당한다. 기존 자치행정과와 도시교통과, 경제체육과 등에 분산돼 있던...",
+    "source_url": "https://www.kwnews.co.kr/article/20261205500377",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 종로구가 제5차 국가철도망 구축계획 수립안에 수도권광역급행철도(GTX)-E노선과 고양신사선이... 평창역 등 중간 정차역의 신설 여부와 구체적인 위치는 후속 사업 과정에서 결정된다. 유찬종 구청장은...",
+    "source_url": "https://www.segye.com/newsView/20261207508708?OutUrl=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강서구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "(안)'에 GTX-E·F 노선과 지하철 2호선 신정지선 김포 연장 사업이 반영된 데 대해 환영의 뜻을 밝혔다. 이번... 다만 이번 공청회에서는 전체 노선 구간만 제시됐으며 중간 정차역의 구체적인 위치는 공개되지 않았다. 앞서...",
+    "source_url": "https://www.job-post.co.kr/news/articleView.html?idxno=243334",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "GTX-E와 고양신사선을 포함해 103조6000억원 규모의 신규사업이 반영됐다. 국토부는 공청회 의견 수렴과 관계 기관 협의, 철도산업위원회 심의·의결을 거쳐 이달 중 계획을 확정·고시할 예정이다. 평창역 등 중간 정차역...",
+    "source_url": "https://www.khan.co.kr/article/202612071039001",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "남양주",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "절차를 마치고 내년 4월 착공을 목표로 후속 절차를 진행하고 있다. 단지는 지하철 4호선 오남역에서 도보 약 4분 거리에 위치한다. 인근 남양주 왕숙지구에는 수도권광역급행철도(GTX)-B노선 정차역이 들어설 예정이다.",
+    "source_url": "http://www.koreastocknews.com/news/articleView.html?idxno=122701",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "사진/종로구청 종로구(구청장 유찬종)가 수도권광역급행철도(GTX)-E노선과 고양신사선의 국가철도망... 일대 정차역이 예상된다. 사진/종로구청 구는 3개 역이 신설되면 철도 접근성이 낮은 평창동과 부암동 등 북부지역...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3773970",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "수도권광역급행철도(GTX)-E노선과 고양신사선이 제5차 국가철도망 구축계획 수립안에 신규 사업으로... 계획을 확정·고시할 예정이다. 평창역 등 중간 정차역의 신설 여부와 구체적인 위치는 후속 사업 과정에서 결정된다.",
+    "source_url": "https://www.hg-times.com/news/articleView.html?idxno=307644",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 서울 종로구(구청장 유찬종)는 수도권광역급행철도(GTX)-E노선과... 평창역 등 중간 정차역의 신설 여부와 구체적인 위치는 후속 사업 과정에서 결정된다. 유찬종 구청장은...",
+    "source_url": "https://www.cnbizm.com/news/articleView.html?idxno=323886",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "인천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "수도권 주요 거점을 빠르게 연결하는 GTX와 지역 주민들의 일상적인 이동을 담당하는 도시철도는 정차역과 이용 목적 등에서 차이가 있다는 것이다. 광역교통망 확충이라는 측면에서는 인천시가 성과를 거뒀지만 지역...",
+    "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734055",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "GTX-E·고양신사선 예상 노선도 종로구가 GTX-E와 고양신사선이 제5차 국가철도망 구축계획 수립안에... 다만 중간 정차역의 신설 여부와 구체적인 위치는 향후 사업 추진 과정에서 확정될 사안이다. 국토부는 관계기관...",
+    "source_url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319505",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강서구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 강서구를 지나는 수도권광역급행철도(GTX) E·F 노선과 지하철 2호선 신정지선 김포 연장사업이 정부의... 다만 현재 공개된 내용은 노선 구간에 관한 것으로, 중간 정차역의 구체적인 위치는 확정되지 않았다....",
+    "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091919",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "종로구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 종로구는 수도권광역급행철도(GTX)-E노선과 고양신사선이 제5차 국가철도망 구축계획 수립안에 신규... 평창역 등 중간 정차역의 신설 여부와 구체적인 위치는 후속 사업 과정에서 결정된다. 유찬종 종로구청장은...",
+    "source_url": "https://www.munhwa.com/article/11636677?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강서구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 강서구를 지나는 수도권광역급행철도(GTX) E·F 노선과 지하철 2호선 신정지선 김포 연장 등 3개 노선이... 다만 이번 공청회에서는 노선 구간만 제시됐으며 중간 정차역의 위치는 공개되지 않았다. 앞서 구는...",
+    "source_url": "https://www.munhwa.com/article/11636666?ref=naver",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남",
+    "dev_type": "산업단지",
+    "summary": "여수·광양·순천, 신규 투자와 기존 산단의 전환을 함께 볼 때 여수와 광양은 정부의 산업위기 선제대응지역으로 지정돼 지원을 받아온 곳이다. 광양만권경제자유구역에는 여수국가산단과 광양제철소를 기반으로 화학...",
+    "source_url": "https://www.newswhoplus.com/news/articleView.html?idxno=76335",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "전남광주시",
+    "dev_type": "산업단지",
+    "summary": "통합시는 무안군 현경면 일원 347만 제곱미터 규모의 국가산단 조성을 위해 사업시행자 조기 지정과 핵심 기업 유치를 추진하기로 했습니다. 시는 현재까지 30개 기업으로부터 1조 2천억 원 규모의 투자 의향을 확인한...",
+    "source_url": "https://mpmbc.co.kr/NewsArticle/1548973",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광주",
+    "dev_type": "산업단지",
+    "summary": "산단 부지 조성 사업은 연내 예비타당성조사 면제를 거쳐 내년 국가산단 지정과 인허가, 개발제한구역 해제, 63만평 규모 우선 착공 부지 정비 등을 차례로 밟는다. 내년부터 4년간 6조원 규모의 반도체 산업 지원 재원을...",
+    "source_url": "https://www.cstimes.com/news/articleView.html?idxno=730836",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "대덕구",
+    "dev_type": "기타개발",
+    "summary": "향후 국가기관 이전 과정에서 대덕구 연축지구를 우선 고려해 달라고 요청했다. 혁신지구로 지정된 이후에도... 사업 지연으로 주민 불안이 커지고 산단 근로자의 주거 안정과 지역 균형발전이라는 당초 취지도 차질을...",
+    "source_url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419012",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "서울",
+    "dev_type": "신도시",
+    "summary": "임 의원이 제시한 광명시흥선은 KTX광명역에서 광명시흥 3기 신도시를 거쳐 신설을 추진하는 스피돔역과 광명사거리역, 서울 신도림역을 연결하는 노선이다. GTX-D는 인천국제공항에서 광명시흥을 지나 서울...",
+    "source_url": "https://www.cwn.kr/news/articleView.html?idxno=63566",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명",
+    "dev_type": "신도시",
+    "summary": "광명시가 광명시흥 3기 신도시에 유치를 추진하는 5만 석 규모의 돔구장에 문화산업과 관광경제를 접목하려는 것도 이러한 이유에서다. 시설의 규모를 앞세운 유치 경쟁에서 한발 더 나아가 건립 이후의 경제적 생존...",
+    "source_url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197562",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "광명시는 광명시흥 3기 신도시 부지에 들어설 5만석 돔구장을 단순한 경기장을 넘어 사계절 내내 문화와 관광이 이어지는 랜드마크로 기획하고 있다. 상설 전시·공연장과 세계적 기업의 브랜딩 공간을 결합해 대규모...",
+    "source_url": "https://www.eroun.net/news/articleView.html?idxno=97792",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명",
+    "dev_type": "신도시",
+    "summary": "▲ 광명·시흥 3기 신도시와 재개발·재건축 등 도시 변화 과정에서 시의회가 가장 중요하게 살펴야 할 점은 무엇인가? 개발의 속도보다 시민의 삶과 권리가 우선돼야 합니다. 도시의 외형이 커지더라도 오랫동안 살아온...",
+    "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338724",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "프로구단 일정 제약 없는 유연한 대관…K팝·공연·전시 등 콘텐츠 다각화 경기 광명시가 광명시흥 3기 신도시 개발 부지에 추진하는 5만 석 규모 돔구장을 사계절 공연과 전시, 관광이 어우러지는 K-컬처 랜드마크로...",
+    "source_url": "https://news.tf.co.kr/read/national/2397509.htm",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "경기 광명시는 광명시흥 3기 신도시 부지에 유치를 추진 중인 5만 석 규모 돔구장을 사계절 내내 방문객이 찾는 복합 문화·관광 거점으로 육성한다고 7일 밝혔다. 돔구장 지속가능한 운영 모델. [사진=광명시] 시에 따르면...",
+    "source_url": "https://www.newspim.com/news/view/20261207000264",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "프로구단 일정 제약 없는 대관 운영 구상…상설 전시·국제행사·체류형 관광으로 수익 다각화 광명시가 광명시흥 3기 신도시에 유치를 추진 중인 5만 석 규모의 돔구장을 대형 공연과 국제 스포츠 행사, 상설 전시, 관광...",
+    "source_url": "https://www.livesnews.com/news/article.html?no=66734",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광교",
+    "dev_type": "신도시",
+    "summary": "다음은 고양창릉 S-2블록… 12월 284가구 예정 국토교통부가 발표한 다음 공급지는 3기 신도시 고양창릉 S-2블록입니다. 전체 1,057가구 중 284가구가 LH의 첫 지분적립형 물량입니다. 최초 지분은 광교와 같은 25%이고...",
+    "source_url": "https://www.rcast.co.kr/news/articleView.html?idxno=32234",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "광명시(시장 박승원)가 광명시흥 3기 신도시에 유치를 추진 중인 5만 석 돔구장을 연중 공연과 전시, 관광을 즐길 수 있는 K-컬처 랜드마크로 조성한다는 구상을 내놨다. 시는 대형 공연과 스포츠 경기 유치뿐 아니라 상시...",
+    "source_url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501339",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "신도시",
+    "summary": "서울의 높은 전셋값을 피해 경기도로 옮겨 오는 가구, 높은 집값과 대출 규제로 집 사기를 미룬 가구, 3기 신도시 등의 청약을 기다리는 가구가 더해졌기 때문이다. 공급은 줄고 수요는 늘면서 전월세 시장의 불균형이...",
+    "source_url": "http://www.mediagunpo.co.kr/22210",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "광명시",
+    "dev_type": "신도시",
+    "summary": "특히 신천~하안~신림선은 시흥 신천역에서 광명·시흥 3기 신도시와 하안동을 거쳐 서울 금천구 독산·신림동을 잇는 16.4㎞의 광역철도 사업으로 관련 4개 지자체의 공동 사전타당성조사에서 비용 대비 편익 1.15를 확보한...",
+    "source_url": "https://www.cwn.kr/news/articleView.html?idxno=63510",
+    "pub_date": "2026-12-07"
+  },
+  {
+    "region": "강릉시",
+    "dev_type": "산업단지",
+    "summary": "강릉시, 천연물바이오 국가산단 조성 박차…227개 기업 입주 의향 확보  한국AI부동산신문",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5COXB5bXY5VnpJLWZ1cXhEaEFLZUN5NGVOZ2l0amRnS2xWOHdDSmc2OHZ1S3FQU1hnRUhlNDMxbkJmVWU1eUV3NGVsRGE?oc=5",
+    "pub_date": "2026-12-07"
+  },
+  {
     "region": "고덕신도시",
     "dev_type": "신도시",
     "summary": "앞서 지난 10월 승인된 고덕국제신도시 제20차 개발계획 변경으로 계획인구는 최초 계획보다 1만9148명(14.1%), 계획세대수는 1만4431세대(26.6%) 늘어났다. 반면 지난 2013년 계획인구 감소를 이유로 입체교차로는 3곳에서...",
@@ -623,6 +1526,335 @@
     "pub_date": "2026-12-06"
   },
   {
+    "region": "수원특례시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "노후 주거지 정비와 주택 공급, 역세권·공공청사 복합개발, 대학 연계 공간과 스마트도시 전환을 추진하고 광역철도와 생활교통 기반을 넓히는 구상이다. 교통 분야에서는 앞선 연재 이후 새로운 발표가 나왔다....",
+    "source_url": "http://www.newstown.co.kr/news/articleView.html?idxno=724597",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "서울시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "공동 개발부터 실증, 인재 양성, 사업화까지 지원하겠다\"며 \"서울시 공공공간으로 로봇 테스트베드를 확대해 기업들이 기술을 실증하고 성장할 수 있는 환경을 만들 것\"이라고 밝혔다. 서울시는 수서역세권에...",
+    "source_url": "https://www.fnnews.com/news/202612061817453881",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "강서구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "역세권 개발과 관광·숙박업 활성화를 동시에 노린다는 구상이다. 동시에 아산시는 중규모 돔 유치 제안서를 제출할 것으로 보인다. 서울시는 앞서 강서구 마곡 유휴지 일대를 활용한 돔구장 유치 구상을 내놓은 것으로...",
+    "source_url": "https://www.busan.com/view/busan/view.php?code=2026120618162041173",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "진주시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "이번 사업은 신진주역세권 개발과 연계해 증가하는 교통량에 능동적으로 대응하고 농업기술센터를 찾는 시민들의 접근성을 높이기 위한 민선 9기 핵심 공약 프로젝트로 추진됐다. 총 9억 원의 사업비(시비 3억 원...",
+    "source_url": "http://www.gndomin.com/news/articleView.html?idxno=499821",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "관악구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "역세권 개발을 단순히 건물을 새로 짓는 데 그치지 않고 침수 예방과 보행 편의, 범죄 예방까지 고려한 생활밀착형 도시정비로 추진하겠다는 것이다. 박준희 관악구청장은 “신대방역 일대는 난곡생활권의 주요 교통...",
+    "source_url": "https://biz.heraldcorp.com/article/10960533?ref=naver",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "진주시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "이번 공사는 신진주역세권 개발로 증가하는 교통수요에 대응하고 농업기술센터 방문 시민들의 교통 접근성을 개선하기 위한 민선 9기 공약사업으로 추진됐다. 시는 시비 3억 원과 특별교부세 6억 원 등 총 9억 원을 투입해...",
+    "source_url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319456",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "관악구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울 관악구가 노후 저층 주택이 밀집한 신대방역 일대를 상업·업무 기능을 갖춘 복합 역세권으로 재편한다. 민간 개발을 유도하는 동시에 침수 방지시설과 보행공간을 확충해 주거환경을 개선한다는 구상이다....",
+    "source_url": "http://www.inews24.com/view/2034345",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "돌파구",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "민간 개발 중심의 대전역세권 주요 개발사업이 잇따라 좌초 위기에 놓인 가운데 공공개발인 쪽방촌 정비사업이 역세권 개발 재개의 신호탄을 쏘아 올릴 수 있을지 주목된다. 6일 중도일보 취재결과, 대전시는 지난 4일...",
+    "source_url": "https://www.joongdo.co.kr/web/view.php?key=20261206010001974",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "인천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "앞으로 민간투자자 유치 여부와 함께 GTX 노선과의 역세권·환승 역할 분담을 어떻게 설계하느냐가 본사업... 인천신항의 컨테이너 물동량이 꾸준히 증가하고 배후단지 개발이 본격화되고 있음에도 이 노선이 다시...",
+    "source_url": "https://www.joongboo.com/news/articleView.html?idxno=363744592",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "무인택시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "시는 수서역세권에 2030년 6월 로봇벤처타운, 2031년 12월 서울로봇테크센터를 각각 조성할 계획이다. 기존 로봇플러스 테스트필드와 연계해 로봇 제조기업과 AI·소프트웨어 기업의 공동 기술 개발부터 실증, 사업화까지...",
+    "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2027571",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "자율주행택시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "수서역세권에 들어설 로봇벤처타운과 서울로봇테크센터는 각각 2030년 6월, 2031년 12월 조성을 목표로 한다.... 기술을 개발해 실증과 사업화로 이어가도록 지원할 계획이다. 오세훈 서울시장은 수서 로봇 클러스터를...",
+    "source_url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629785",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "포천시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "김득년 도시전략과장은 \"소흘역세권은 향후 포천시 남부권 성장의 핵심 거점이 될 지역\"이라며 \"체계적이고 미래 지향적인 역세권 개발 계획을 수립하기 위해 불가피하게 개발행위를 제한하는 만큼 시민들과 토지...",
+    "source_url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043268",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "김포시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "실제 늦춰질 가능성이 높다”며 “전체 집값이 동반 하락하기보다 지역별 가격 격차가 심화될 수 있다”고 전망했다. [ 경기신문/김포 = 박영재 기자 ] 김포시 풍무역세권 도시개발사업 주택건설 현장. (사진=경기신문 DB)",
+    "source_url": "https://www.kgnews.co.kr/news/article.html?no=922544",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "전남광주통합특별시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "광주송정역세권 개발부터 지역 균형발전, 시민 참여 행정까지 광산구가 그리는 미래 도시의 청사진을 들어봤다. 다음은 일문일답. '백만 광산, 오백만 전남광주통합특별시' 비전이 단순한 인구 목표를 넘어 광산구와...",
+    "source_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090398",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "자율주행택시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "서울시는 수서역세권에 로봇벤처타운과 서울로봇테크센터를 조성해 로봇 제조사와 소프트웨어 기업이 공동 개발한 기술을 실제 작업 환경에서 검증하도록 지원할 계획이다. 5일에는 선전 인재공원에서 앱으로 주문한...",
+    "source_url": "https://www.dt.co.kr/article/12099101?ref=naver",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "음성시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "조병옥 군수는 \"군민의 염원과 초광역 협력이 빚어낸 결실\"이라며 \"최종 확정은 물론 역세권 개발과 공공기관 2차 이전 유치 등에 행정력을 집중 하겠다\"고 강조했다. 음성",
+    "source_url": "https://www.dynews.co.kr/news/articleView.html?idxno=877194",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "인천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "또 역세권과 철도 주변 지역을 연계한 개발을 통해 주민들의 산책·휴식 공간과 생활편의시설을 확충하고, 쾌적한 정주 환경을 조성해 구도심에도 새로운 활력을 불어넣을 것으로 기대된다. 박찬대 인천시장은 지난달...",
+    "source_url": "https://www.kyeongin.com/article/1776049",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "이천",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "다만 철도망 확충이 지역경제 활성화와 산업 경쟁력 강화로 이어지기 위해서는 노선 건설뿐 아니라 역세권 개발과 기존 대중교통망 연계, 산업단지 접근성 개선 등의 후속 정책도 함께 마련돼야 한다. ■ 국회 토론회부터...",
+    "source_url": "https://www.ppss.kr/news/articleView.html?idxno=325089",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "교산신도시",
+    "dev_type": "신도시",
+    "summary": "더블 역세권을 기대할 수 있다는 점에서 더욱 반갑다”며 “계획대로 추진되면 좋겠다”고 강조했다.... 여기에 감일2지구와 하남 교산신도시 등 주변 지역의 개발사업도 추진되고 있다. 기존 생활 인프라에 더해...",
+    "source_url": "https://www.etoday.co.kr/news/view/2657155",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "서울",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "공동 개발하고 실증하고 인재를 양성해 사업화하는 단계까지 나갈수 있도록 각종 지원책을 모색할 생각”... 수서역세권에는 기업 입주 공간인 ‘로봇벤처타운’을 2030년 6월, 종합지원시설인 ‘서울로봇테크센터’를...",
+    "source_url": "https://www.hankyung.com/article/202612061519i",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "무인택시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "중국이 로봇 기술 개발을 넘어 일상생활 속 실증과 상용화에 속도를 내는 가운데 서울시도 수서역세권을 중심으로 피지컬 AI 산업 생태계 구축에 나선다. 서울시는 2030년 로봇벤처타운, 2031년 서울로봇테크센터를 조성해...",
+    "source_url": "https://www.sedaily.com/article/20123209?ref=naver",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "울산",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "3분기 말 수주잔고에는 6월 계약한 '울산 KTX역세권 A4블럭 개발사업'(1798억원)이 공사기간 2030년 11월까지로 올라 있다. 기납품액은 아직 없다. 남은 변수는 인허가 시점이다. 착공 목표에 맞추려면 그 전에...",
+    "source_url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195815",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "혁신도시",
+    "dev_type": "신도시",
+    "summary": "또 철도 접근성이 실제 인구 유입과 산업 성장으로 이어지려면 역세권 개발과 환승 교통, 주거·생활 기반 확충도 함께 추진돼야 한다. 조병옥 군수는 \"이번 쾌거는 철도대책위원회의 헌신과 임호선 국회의원·6개...",
+    "source_url": "http://www.cctimes.kr/news/articleView.html?idxno=940753",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "성남시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "다만 D·F 노선의 구체적인 경로와 정차역은 확정되지 않아, 계획안 반영만으로 역 신설이 결정된 것은 아니다. 신상진 성남시장은 \"시민 여러분과 함께 힘을 모은 덕분에 경기남부광역철도와 수서~평택 선로 확충, GTX-D...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3773846",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "성남시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "수도권 순환 노선인 GTX-F의 정자역 정차도 지역 현안이다. 두 노선의 세부 경로와 정차역은 향후 구체화된다. 국토교통부는 공청회 의견 수렴과 관계기관 협의, 철도산업위원회 심의를 거쳐 계획을 확정·고시한다....",
+    "source_url": "https://www.cnbnews.com/news/articleView.html?idxno=1026765",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "용인시",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "용인시는 이를 계기로 GTX-A와 수인분당선이 정차하는 구성역에 고속철도 정차역을 추진할 방침이다. 기흥역은 GTX-F가 들어서면 수인분당선과 용인경전철을 잇는 환승 거점이 될 수 있다. 기흥에서 동탄을 거쳐...",
+    "source_url": "https://www.cnbnews.com/news/articleView.html?idxno=1026779",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "통합시",
+    "dev_type": "산업단지",
+    "summary": "입주 협약이 법정 절차는 아니지만 국가산단 지정 등 후속 단계로 나아가기 위한 사실상의 필수 관문인 만큼 체결 자체는 기정사실로 보는 분위기다. 통합시 관계자는 \"팹 배치가 확정되면 곧바로는 아니더라도 조만간...",
+    "source_url": "https://www.namdonews.com/news/articleView.html?idxno=931454",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "나주시",
+    "dev_type": "산업단지",
+    "summary": "추가 지정을 검토하는 데 주목하며 인센티브와 행정지원 효과 등을 분석해 노안 지역의 경제자유구역 편입 가능성을 선제 검토하라고 주문했다. 시는 에너지국가산단 79만3천388㎡(24만평)·노안일반산단 59만5천41...",
+    "source_url": "http://www.kjdaily.com/article.php?aid=1796547108694586008",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "여수시",
+    "dev_type": "산업단지",
+    "summary": "국가산단 등의 안전사고에 대비한 화상 진료 기능도 대폭 강화한다. 여수전남병원은 화상 진료 시설을 설계에... 지역응급의료센터 지정을 추진한다. 섬 주민의 의료 접근성을 높이기 위한 방문 진료·원격 협진 사업도...",
+    "source_url": "http://www.kjdaily.com/article.php?aid=1796547104694578008",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "광주",
+    "dev_type": "산업단지",
+    "summary": "광주 군공항 일대 825만 ㎡는 호남권 반도체 첨단 국가산업단지 후보지로 지정된 상태다. 정부와... 산단 내 공공폐수처리시설을 건설하고 처리수를 하천유지용수로 활용하는 환경대책도 추진한다. 전력 수요에...",
+    "source_url": "https://www.sedaily.com/article/20123284?ref=naver",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "전남광주특별시",
+    "dev_type": "산업단지",
+    "summary": "목포·완도 김산업 진흥구역 지정에는 25억원, 국립수산종자원 건립에는 3억원이 각각 반영됐다.... 고령층 건강관리와 관련한 AI 시니어 헬스케어 제품 실증센터 구축에는 18억원이 반영됐으며, 여수국가산단의 AI 기반...",
+    "source_url": "https://www.joongdo.co.kr/web/view.php?key=20261203010001146",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "광주",
+    "dev_type": "산업단지",
+    "summary": "전체 면적은 364.19㎢이며, 광주 관내 지정 면적은 248.06㎢다. 반도체 국가산단 예정지와 주변의 투기성 거래를 막고 지가 급등을 예방한다는 취지였다. 토허구역을 지정한 지 이제 12월이면 5개월째 접어든다. 넓은 지역을...",
+    "source_url": "https://www.namdonews.com/news/articleView.html?idxno=931201",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "대덕구",
+    "dev_type": "공공택지",
+    "summary": "최근 서울에서 홍 장관을 만난 박 의원은 \"수도권 제2차 공공기관 이전과 이후 진행될 국가기관 이전에... 2022년 공공주택지구 지정 이후 사업 추진이 지연되고 있어 주민 피로도가 심화되고 있는 점과 산단 근로자의 주거...",
+    "source_url": "https://www.ggilbo.com/news/articleView.html?idxno=1197677",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "전남광주시",
+    "dev_type": "산업단지",
+    "summary": "확정하고 국가산업단지 후보지로 지정하면서 관련 기반시설 구축에 본격 착수했다. 최근 한전은 호남 반도체 산단 전력망 구축을 위해 설계·공사 입찰 등을 잇따라 추진했다. 여기에다 전남광주시는 삼성전자와...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120509520002053?did=NA",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "영주시",
+    "dev_type": "산업단지",
+    "summary": "첨단베어링 국가산단에는 드론 부품업체와 방산기업, 협력업체 등을 유치해 부품 개발·생산과 비행시험이... 지난해 7월 안정면과 창진동, 평은면, 봉현면 일대 4곳이 드론특별자유화구역으로 지정됐으며, 올해...",
+    "source_url": "https://www.news1.kr/local/daegu-gyeongbuk/6376401",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "군포시",
+    "dev_type": "신도시",
+    "summary": "광교역과 반월역 잇는 14.54㎞ 광역철도 군포시가 제안한 노선은 광교역에서 출발해 북수원 장안·이목지구와 의왕역, 의왕·군포·안산 3기 신도시를 거쳐 반월역까지 이어지는 총연장 14.54㎞의 광역철도다. 시는 노선이...",
+    "source_url": "http://www.mediagunpo.co.kr/22208",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "인천",
+    "dev_type": "신도시",
+    "summary": "‘시험대 △종합 - ’3기 신도시‘인천 계양 입주 코앞인데…GTX-D 개통은 빨라야 9년 뒤 - “내년 말 환율 1200원대로 내려간다” - 비노조원도 가입 가능… 양대노총’연합형 퇴직연금‘설계 마무리 - 전작권 전환...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01915526645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "인천",
+    "dev_type": "신도시",
+    "summary": "인천공항을 기점으로 인천 계양과 부천 대장 등 3기 신도시를 지나는 GTX D·E 노선 구축에 속도를 내 수도권 외곽지역의 출퇴근 부담을 덜겠다는 계획이다. 인천발 KTX의 기점도 송도역에서 인천공항까지 늘릴 수 있는...",
+    "source_url": "https://www.kyeongin.com/article/1776082",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "군포",
+    "dev_type": "신도시",
+    "summary": "역점 사업인 신분당선 의왕·군포·안산 연장선이 추가 검토 사업에 포함된 데 대해 한대희 군포시장은 “우려가 컸던 3기 신도시 광역 교통 문제가 철도 중심으로 재편될 수 있는 발판을 마련하게 됐다”고 평가했다....",
+    "source_url": "https://www.kyeongin.com/article/1776081",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "신도시",
+    "summary": "3기 신도시 등 정부의 신규 주택 공급에 대응해 입주 초기 교통 불편을 최소화한다는 구상도 들어 있다. 국토부는 경기남부광역철도와 GTX-D·E·F, 위례과천선 의왕 연장, 서울8호선 의정부 연장, 고양은평선 일산 연장...",
+    "source_url": "https://www.kyeongin.com/article/1776079",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "반드시",
+    "dev_type": "신도시",
+    "summary": "전반기 2년 동안 반드시 성과를 내고 싶은 과제로는 광명시 3기 신도시와 일반산업단지, 첨단산업단지 조성 등을 꼽았다, 유 의원은 \"광명·시흥 지역은 수도권 서남부의 핵심 성장거점으로 주목받지만 그동안...",
+    "source_url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043274",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "안산시",
+    "dev_type": "신도시",
+    "summary": "아울러 3기 신도시 안산장상지구 조성에 따른 교통량 증가에 대비해 서서울TG 및 영동고속도로 진출입로 개설도 요구했다. 이와 함께 반월국가산업단지 내 주차 공간 부족 등 기반시설 개선을 위한 정부 차원의 적극적...",
+    "source_url": "https://www.kgnews.co.kr/news/article.html?no=922456",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "서울",
+    "dev_type": "신도시",
+    "summary": "수도권에서는 GTX-D·E·F 신설로 남양주와 인천 계양 등 3기 신도시의 서울 접근성이 개선될 것으로 기대된다. 한국교통연구원은 철도망 확충 시 인천~남양주 이동시간이 106분에서 49분으로, 부천~강남은 55분에서...",
+    "source_url": "https://www.ajunews.com/view/20261206161649719",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "반드시",
+    "dev_type": "신도시",
+    "summary": "급증하는 인구와 광역 교통수요에 대응하기 위해 3기 신도시를 준용하는 것 이상으로 총사업비 대비 20% 이상의 광역교통개선대책 사업비가 반드시 편성되야 한다고 설명했다. 이외에도 공공임대 확대에 따른 재정보전...",
+    "source_url": "https://www.kgnews.co.kr/news/article.html?no=922522",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "경기도",
+    "dev_type": "신도시",
+    "summary": "반면 서울의 높은 전셋값을 피해 경기도로 유입되는 가구와 주택 매입을 미루거나 3기 신도시 등의 청약을 기다리는 가구가 늘면서 임대 수요는 증가했다. 보고서는 이 같은 수급 불균형을 해소하고 세입자의 주거...",
+    "source_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091838",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "진천군",
+    "dev_type": "산업단지",
+    "summary": "진천군 산업단지 조성 박차  충청타임즈",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pV1JGRmFjX0RGNGZkUlpham9jZVNRTVpkcEhva0wyc0pEeVZWNFVwbGE3QklVMloxMERQbDlZTGU2MEV2akh3M3E3Wi1DR1k1T1Y5eVREWjZrRUJiS2ludlhTUlJVaVk?oc=5",
+    "pub_date": "2026-12-06"
+  },
+  {
+    "region": "진천군",
+    "dev_type": "산업단지",
+    "summary": "진천군 4대 산업단지조성 속도 낸다  충북일보",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wa25OdEJpQS1SYmFlVTU4VkhDZEpVMnBpUWdUbFAxcXRvRWFhVnRySUNDOWZkTC1tcXJ4YU95MTZpbFFXX0M1bTFxVWtmY3hvS29UVEhVUjNwS1VBbmVYV1ln?oc=5",
+    "pub_date": "2026-12-06"
+  },
+  {
     "region": "계양지구",
     "dev_type": "신도시",
     "summary": "이씨는 2023년 9월 3기 신도시인 인천 계양지구 사전 청약에 당첨됐다. 공공분양이라면 시간이 오래... 이전과 개발계획의 전면 재검토를 요구하고 있다. 공급 부지에 포함된 방첩사령부 역시 당초 예상보다 이전 규모가...",
@@ -1236,6 +2468,27 @@
     "dev_type": "신도시",
     "summary": "의왕·군포·안산 등 3기 신도시 주민들의 서울 접근성을 개선하겠다는 취지다. 철도망 확충이 계획대로 이뤄지면 수도권 주요 지역의 이동 시간도 단축될 것으로 예상된다. 경기 부천에서 서울 강남까지 이동 시간은...",
     "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=330092",
+    "pub_date": "2026-12-05"
+  },
+  {
+    "region": "스마트도시",
+    "dev_type": "산업단지",
+    "summary": "협의체를 중심으로 광주시를 공식 상생협력 지역으로 지정할 것과 3만 호 규모의 스마트도시 조성 및 첨단 국가산단 지정을 강력하게 촉구하는 중이다. 박 시장은 “수십 년간 규제의 굴레 속에서 특별한 희생을 강요당해...",
+    "source_url": "https://www.kyeonggi.com/article/20261129580335",
+    "pub_date": "2026-12-05"
+  },
+  {
+    "region": "서울",
+    "dev_type": "신도시",
+    "summary": "광명·시흥 3기 신도시와 광명시흥 테크노밸리 등 대규모 개발사업에 따른 교통수요에 대응하고 서울 서남권과 수도권 주요 거점을 연결하는 광역교통 기반을 확대할 계기가 될 것으로 기대된다. 특히 신천~하안~신림선은...",
+    "source_url": "https://www.tournews21.com/news/articleView.html?idxno=149933",
+    "pub_date": "2026-12-05"
+  },
+  {
+    "region": "김포",
+    "dev_type": "교통망(GTX 등)",
+    "summary": "GTX-D 노선 어디로? 김포·강남·원주…정차역·개통 전망  창원특례신문",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lRjgwbU9saGVCUU9WWkVmbk0zdkFLMzFIbzR2dXF6RTJtNlM0MTVGQk8tVmZqOF9JWDdkaE1CaWxwcGF4MDdFTUl1WVA1a3psTklkRUt3b183Y3p4aW9uSVRiQ20zXzTSAWtBVV95cUxQZUw4a2FHRnpHaktvZG9MN29PTlllQ0pRS1czT0Joa0RoSEZnTmI5dEIzRnRISklXbGFTb2JFaEFmeWZXY0I4MGdTQjhBVnlqUGNGMXV6S1R3TjVCNEptX1dieDJ2aUlGMThlMA?oc=5",
     "pub_date": "2026-12-05"
   },
   {
