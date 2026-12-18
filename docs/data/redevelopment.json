@@ -1,5 +1,173 @@
 [
   {
+    "zone_name": "양동3구역",
+    "region": "신가동",
+    "stage": "관리처분계획인가",
+    "summary": "광천동과 신가동, 양동3구역, 누문구역, 방림삼일 등 5곳은 관리처분계획인가를 받고도 착공에 이르지 못했다. 이 중 광천동과 신가동은 광주권 전체 재개발 사업면적의 40%가량을 차지한다. 신가동, 29일 시공사 선정...",
+    "source_url": "https://view.asiae.co.kr/article/2026121809113317430",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "목동지구",
+    "region": "목동지구",
+    "stage": "관리처분계획인가",
+    "summary": "서울시는 이번 통합심의에서 ‘목동지구 14개 전체 단지 계획에 대한 도시적 맥락에서의 개략적... 지난달 사업시행인가를 위한 주민공람에 돌입해 이달 초 공람을 마쳤으며 내년 관리처분인가를 목표로 사업이...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02400966645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신당8구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2016년 조합설립인가와 2018년 사업시행인가를 거쳐 2023년 포스코이앤씨를 시공사로 선정했으며, 2024년 5월에는 관리처분계획인가를 받았다. 한편, 주거시설 정비와 함께 주변 생활환경을 개선하는 계획도 추진...",
+    "source_url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276710",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "남천2구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "남천2구역 삼익비치는 올해 10월 조합원 분양 신청을 마치고, 조합에서 분양 배정과 분담금 등을 구체화하는 관리처분계획을 마련하고 있고요. 또 우리 지역의 광안2구역은 지난 7월 준공인가를 받아 입주가 최근에...",
+    "source_url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125711",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "칠성24지구",
+    "region": "서울",
+    "stage": "관리처분계획인가",
+    "summary": "북구 칠성24지구 재건축 조합도 지난해 코오롱글로벌에서 서한으로 시공사를 교체한 데 이어 올해 7월 관리처분계획인가를 받았다. 사업 지연에 따른 금융비용과 공사비 부담이 커지면서 건설사 브랜드보다 실제 사업...",
+    "source_url": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121800838.html",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신월곡1구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2016년 신월곡1구역과 성북2구역의 결합정비구역 지정에 이어 2020년 8월 사업시행계획인가, 2022년 12월 관리처분계획인가를 거쳤다. 2023년 9월에는 조합원과 세입자를 대상으로 이주 공고가 이뤄졌다. 성매매집결지...",
+    "source_url": "https://www.ajunews.com/view/20261218085936013",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신월곡1구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2016년에는 신월곡1구역과 성북2구역의 결합정비구역 지정이 고시됐고, 2020년 8월 사업시행계획인가와 2022년 12월 관리처분계획인가를 거쳤다. 2023년 9월에 이주 공고가 진행됐다. 구는 성매매 집결지 폐쇄를 민선...",
+    "source_url": "https://www.mk.co.kr/article/12237494",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "정비구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2020년 8월 사업시행계획인가와 2022년 12월 관리처분계획인가를 거쳤다. 2023년 9월에 이주 공고가 진행됐다. 성북구는 성매매 집결지 폐쇄를 민선 8기 핵심 공약으로 추진해 왔다. 이주 과정에서 극심한 갈등이...",
+    "source_url": "https://www.livebiz.today/news/articleView.html?idxno=207784",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립 및 인가, 이주·철거 등의 절차를 거쳐 2028년 착공할 계획이다. 공공재건축 신규 후보지 발굴도 추진한다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과...",
+    "source_url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322348",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신월곡1구역",
+    "region": "성북구",
+    "stage": "관리처분계획인가",
+    "summary": "2016년 신월곡1구역과 성북2구역을 연계한 결합정비구역 지정이 이뤄졌으며, 2020년 8월 사업시행계획인가, 2022년 12월 관리처분계획인가를 각각 받았다. 2023년 9월에는 조합원과 세입자를 대상으로 이주 절차가...",
+    "source_url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323917",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신월곡1구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2016년에는 신월곡1구역과 성북2구역의 결합정비구역 지정이 고시됐고, 2020년 8월 사업시행계획인가와 2022년 12월 관리처분계획인가를 거쳤다. 2023년 9월에 이주 공고가 진행됐다. 구는 성매매 집결지 폐쇄를 민선 8기...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261218031900004?input=1195m",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "압구정3구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "조합은 내년 상반기 사업시행계획인가를 받고, 하반기에는 조합원 분양신청과 관리처분계획 수립까지 마무리해 최단 기간 안에 이주를 추진할 계획입니다. 조합이 이렇게 속도를 내는 배경에는 조합원들의 보유세 부담이...",
+    "source_url": "https://biz.sbs.co.kr/article_hub/20000353621?division=NAVER",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "신월곡1구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "2016년 성북2구역과의 결합정비구역 지정이 고시됐고, 2020년 8월 사업시행계획인가, 2022년 12월 관리처분계획인가를 받았다. 이주 과정에서는 장기간 시위와 강제집행 등 갈등이 컸다. 구는 2024년 12월 철거에 들어가...",
+    "source_url": "https://view.asiae.co.kr/article/2026121807311955085",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "마천4구역은 2024년 1월 관리처분계획인가를 받은 뒤 같은 해 9월부터 주민 이주를 마쳤다. 그러나 조합과 시공사 간 공사비 증액 협의가 늦어지면서 사업 진척이 더뎠다. 이에 구는 조합과 시공사 간 공사비 협상에...",
+    "source_url": "https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/18/20261218020004?wlog_tag3=naver",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 사업시행계획인가를 확보한 만큼 관리처분계획 수립 및 인가 등 남은 정비사업 절차에 속도를 낼 방침이다. 중곡아파트에서 확보한 사업 추진 경험을 토대로 공공재건축 사업 대상지도 확대한다. 현재 법률...",
+    "source_url": "https://www.apnews.kr/news/articleView.html?idxno=3054297",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "한국토지주택공사는 앞으로 관리처분계획 수립과 인가를 거쳐 주민 이주 및 기존 건축물 철거에 착수할 계획이다. 착공 목표 시점은 2028년으로, 남은 정비사업 절차를 차질 없이 진행한다는 방침이다. 현재 법률...",
+    "source_url": "http://www.newstown.co.kr/news/articleView.html?idxno=726031",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공주택지구",
+    "region": "공공주택지구",
+    "stage": "관리처분계획인가",
+    "summary": "사업면적 30만㎡ 이상 재개발·재건축사업과 대지조성사업, 공공주택지구 조성사업이 새롭게 포함된다.... 처분 완화 등 업계 규제 부담도 줄인다. 반면 중간처리업체 기술인력의 사업장 상시 근무를 의무화해 관리...",
+    "source_url": "https://www.ddaily.co.kr/page/view/2026121713060620777",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "대연3구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "부산 대연3구역 재개발사업의 공동 시공사인 IPARK현산과 롯데건설이 조합에 1839억원 규모의 공사비 증액을... 시공사 측은 내용증명에서 \"접수가 지연될 경우 지연 기간만큼 검증금액 확정, 관리처분 총회 및 조합원 입주...",
+    "source_url": "https://www.the-today.com/news/articleView.html?idxno=95331",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공재개발",
+    "region": "호매실동",
+    "stage": "관리처분계획인가",
+    "summary": "행정처분 전 철저한 법률 검토와 소송 전 갈등 조정을 촉구했다. 조미옥(평동·금곡·호매실동)·김정선 의원... 공공재개발· 화산지하차도 연장공사 등과 관련해 주민과의 투명한 정보 공유와 단기 주차·교통 대책...",
+    "source_url": "http://www.kgnews.co.kr/news/article.html?no=923943",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "이문4구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "이문4구역 재개발 관리처분계획 변경인가  동대문 이슈",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrN1JjaEx4WTAxRy1mY0ZreWJXV3hsRUttUlVwQWRuSWN0RlJqLVE3Tm93UTVFZW5xZy1kd1YySmJoVkFWRk9VdWlmR05MZ2NiWmRvaWc1Tk1lYW91Ni03VTJ3?oc=5",
+    "pub_date": "2026-12-18"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "멈췄던 중곡아파트 재건축 본궤도…LH 공공재건축 첫 사업시행인가  월요신문",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pVW45T2x1WU5FRlNrSmFFMGFrbU9Zd0p0YmhlZlZ2RDd3VG5jb2tNSGpYb2NFVzV4c1FSWWxLRlRUZEFjRWpyZlFMYnFBX2F1cGdoS3lnanFmb1NRQkxNcTJTMkUzNklldHc?oc=5",
+    "pub_date": "2026-12-18"
+  },
+  {
     "zone_name": "마천4구역",
     "region": "송파구",
     "stage": "관리처분계획인가",
@@ -77,6 +245,414 @@
     "stage": "관리처분계획인가",
     "summary": "사업주체인 영등주공1단지아파트재건축정비사업조합은 이 공장과 익산국가산업단지 때문에 \"악취... ◇과자 냄새로 개선명령…익산시 악취 민원 다시 늘어 익산에서는 과자공장 냄새가 주민 민원과 행정처분으...",
     "source_url": "http://www.newskr.kr/news/articleView.html?idxno=108945",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립·인가 이후 이주·철거를 진행하고 오는 2028년 착공을 목표로 사업 추진에 속도를 낼 계획이다. 현재 법률 개정 중인 법적상한용적률 1.3배 적용(공공단독 시행 시) 등 공공재건축 인센티브를...",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3785768",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "발굴한다는 계획이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과 조합의 협력을 통해 사업을 구체적인 실행 단계로 끌어낸 것에 의미가 있다\"라며 \"관리처분 이후 이주·철거를...",
+    "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2032586",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "단계에서 중단됐던 사업이 공공 참여를 통해 실행 단계에 진입했다는 점에서 의미가 있다. Q. 착공은 언제 이뤄지나? 2028년 착공이 목표다. 향후 관리처분계획 인가와 주민 이주, 철거 등의 절차가 남아 있다.",
+    "source_url": "https://www.newspim.com/news/view/20261217001339",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "송파구",
+    "stage": "관리처분계획인가",
+    "summary": "2024년 1월에는 관리처분계획 인가가 이뤄졌으며, 9월부터 시행된 주민 이주도 이미 완료된 상태다. 마천4구역은 조합과 시공사 간의 공사비 증액 문제 해결이 착공을 앞당기는 핵심 과제로 부상했으나, 송파구는...",
+    "source_url": "https://www.ppss.kr/news/articleView.html?idxno=327038",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거를 진행하고, 오는 2028년 착공을 목표로 사업 속도를 높인다. 아울러 현재 법률 개정 중인 법적상한용적률 1.3배 적용(공공단독 시행 시) 등 공공재건축...",
+    "source_url": "https://www.joongangenews.com/news/articleView.html?idxno=571977",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "마천4구역은 2024년 1월 관리처분계획인가를 받고 같은 해 이주를 마쳤다. 하지만 시공사인 현대건설과 공사비 이견을 좁히지 못해 사업이 지연됐다. 송파구와 서울시의 적극적인 중재로 착공 일정을 앞당길 수...",
+    "source_url": "https://www.hankyung.com/article/2026121770221",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 인가와 이주·철거 절차를 마무리하고 2028년 착공한다는 목표다. 향후 공공재건축 관련 규제 완화와 인센티브를 활용해 추가 사업장 발굴에도 나설 방침이다. LH 관계자는 \"이번 중곡아파트 인가는...",
+    "source_url": "http://www.inews24.com/view/2038668",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "관리처분계획 인가 후 이주와 철거를 거쳐 2028년 착공하는 것이 목표다. LH는 공공재건축 후보지도 추가로 발굴할 계획이다. 공공이 단독으로 시행하는 사업에 법적상한용적률의 1.3배를 적용하는 방안은 현재 법...",
+    "source_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91760",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "통해 중곡아파트는 지하 3층~지상 최고 25층, 5개 동, 348가구 규모로 탈바꿈한다. 분양주택 320가구와 공공임대주택 28가구로 구성된다. LH는 향후 관리처분계획인가와 이주·철거를 거쳐 2028년 착공할 계획이다.",
+    "source_url": "https://www.mk.co.kr/article/12236831",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "전용면적 40·49·59·84㎡로 구성되며 분양주택 320가구(공공분양 16가구 포함)와 공공임대주택 28가구가 공급된다. LH는 향후 관리처분계획 수립 및 인가, 이주·철거 등을 거쳐 2028년 착공할 계획이다.",
+    "source_url": "https://www.dt.co.kr/article/12101231?ref=naver",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "송파구",
+    "stage": "관리처분계획인가",
+    "summary": "마천4구역은 2024년 1월 관리처분계획인가를 받은 뒤 같은 해 9월부터 주민 이주를 시작했다. 주민 이주를 모두 마쳤으나 조합과 시공사 간 공사비 증액 협의가 남아 있었다. 구는 착공 지연에 따른 사업비 부담을 줄이기...",
+    "source_url": "https://www.newsis.com/view/NISX20261217_0003913637",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "전용면적은 40·49·59·84㎡로 계획됐다. LH는 앞으로 관리처분계획 수립과 인가를 거쳐 이주·철거를 진행할 예정이다. 2028년 착공이 목표다. LH는 공공재건축 인센티브를 활용해 신규 후보지도 추가 발굴할 계획이다.",
+    "source_url": "https://www.mt.co.kr/estate/2026/12/17/2026121715314511476",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거를 진행하고, 오는 2028년 착공을 목표로 사업 속도를 높일 계획이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과...",
+    "source_url": "https://www.public25.com/news/articleView.html?idxno=60432",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "서울",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거에 나설 예정이다. 아울러 공공 단독 시행 시 법적 상한 용적률의 1.3배를 적용하는 방안 등 현재 입법이 추진 중인 공공재건축 인센티브를 활용해 신규...",
+    "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597872926599",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH 시행 공공재건축 첫 사업시행계획인가 사례 관리처분계획 수립 후 2028년 착공 목표 추진 중곡아파트 재건축 조감도 [사진=LH] [뉴스투데이=김성현 기자] 한국토지주택공사(LH)가 지난 16일 서울 광진구 중곡아파트...",
+    "source_url": "https://www.news2day.co.kr/article/20261217500269",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 앞으로 관리처분계획 수립과 인가를 거쳐 이주·철거 절차를 진행하고 2028년 착공을 목표로 사업을 추진할 계획이다. 공공재건축 인센티브를 활용한 추가 후보지 발굴에도 나선다. 현재 법률 개정이 추진 중인...",
+    "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515338",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH 관계자는 \"이번 인가는 LH 공공재건축 사업 중 첫 사업시행계획인가 사례로 관리처분 이후 이주와 철거 절차를 진행해 2028년 착공 목표를 달성할 수 있도록 사업을 추진하겠다\"며 \"공공재건축 인센티브를 활용해...",
+    "source_url": "http://www.sisacast.kr/news/articleView.html?idxno=103315",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립과 인가를 거쳐 이주·철거를 진행하고 2028년 착공을 목표로 사업을 추진할 방침이다. 현재 법률 개정이 진행 중인 공공 단독 시행 시 법적상한용적률의 1.3배 적용 등 추가 인센티브도 활용해...",
+    "source_url": "https://www.news1.kr/realestate/general/6390486",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "돌파구",
+    "stage": "관리처분계획인가",
+    "summary": "향후 관리처분계획 수립 및 인가를 거쳐 주민 이주와 기존 건축물 철거를 진행하고 2028년 착공한다는 목표다. LH는 공공기관이 단독으로 재건축 사업을 시행할 경우 법적상한용적률의 1.3배까지 허용하는 내용의...",
+    "source_url": "http://www.4th.kr/news/articleView.html?idxno=2124403",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH에 따르면 앞으로 관리처분계획 수립과 인가를 거쳐 이주·철거를 진행하고, 2028년 착공할 계획이다. LH 관계자는 \"이번 인가는 공공과 조합의 협력을 통해 중단됐던 재건축 사업을 실행 단계로 끌어냈다는 점에서...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790186.html",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 앞으로 관리처분계획 수립 및 인가를 거쳐 주민 이주와 기존 건축물 철거를 진행할 계획이다. 착공 목표 시점은 2028년이다. 아울러 현재 법률 개정이 추진 중인 법적상한용적률 1.3배 적용 등 공공재건축...",
+    "source_url": "https://biz.heraldcorp.com/article/10972923?ref=naver",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주와 철거를 진행하고 2028년 착공할 계획이다. 이와 함께 공공이 단독으로 재건축을 시행할 경우 법적 상한 용적률보다 30% 높은 용적률을 적용할 수 있도록 하는...",
+    "source_url": "https://www.lawissue.co.kr/view.php?ud=20261217152816754467191f6c6e_12",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "송파구",
+    "stage": "관리처분계획인가",
+    "summary": "마천4구역은 2024년 1월 관리처분계획인가를 받고 같은 해 9월 주민 이주를 시작했으며 현재 이주를 모두 마친 상태다. 구는 이주 후 착공이 늦어지면 사업비 부담이 커질 수 있어 공사비 협의와 행정절차를 병행했다....",
+    "source_url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160287446394051",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "지하 3층~지상 최고 25층, 5개 동, 348가구 규모로 조성된다. 분양주택 320가구(공공분양 16가구 포함)와 공공임대주택 28가구로 구성된다. LH는 향후 관리처분계획인가와 이주·철거를 거쳐 2028년 착공할 계획이다.",
+    "source_url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/17/N263ZDGBSNDGRHBYHDLXOREBD4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립·인가와 이주·철거를 거쳐 2028년 착공할 예정입니다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과 조합의 협력을 통해 사업을 구체적인 실행 단계로...",
+    "source_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087439",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립과 인가를 마친 뒤 이주·철거 절차에 들어갈 계획이다. 착공 목표 시점은 2028년이다. 공공재건축 사업에 적용할 수 있는 추가 인센티브를 활용해 신규 후보지도 발굴한다. 현재 법률...",
+    "source_url": "https://www.mediapen.com/news/view/1145478",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 사업시행계획인가를 확보함에 따라 관리처분계획 수립과 인가 절차에 착수할 계획이다. 이후 주민 이주와 기존 건축물 철거를 진행하고 2028년 착공을 목표로 후속 사업을 추진한다. 공공재건축 후보지 발굴도...",
+    "source_url": "https://thetracker.co.kr/View.aspx?No=4363571",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "앞으로 관리처분계획 수립과 인가를 거쳐 조합원 이주 및 기존 건축물 철거 등의 절차 등이 남았다. LH는 이 같은 후속 절차를 진행해 2028년 착공을 목표로 사업을 추진할 계획이다. LH는 공공재건축 사업 확대도...",
+    "source_url": "https://www.businessplus.kr/news/articleView.html?idxno=121626",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가, 이주·철거 등을 거쳐 2028년 착공할 계획이다. 현재 법률 개정이 추진 중인 공공단독 시행 시 법적 상한 용적률 1.3배 적용 등 공공재건축 인센티브를 활용해 신규 사업...",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261217/135218992/1",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립·인가와 이주·철거를 거쳐 2028년 착공을 목표로 사업을 추진할 방침이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과 조합의 협력을 통해...",
+    "source_url": "https://www.newsis.com/view/NISX20261217_0003913480",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립·인가 이후 이주와 철거를 진행할 계획이다. LH 관계자는 \"관리처분 이후 이주·철거를 거쳐 2028년 착공 목표를 차질 없이 달성하고, 추가 후보지 발굴을 통해 도심 내 주택공급 확대와 노후...",
+    "source_url": "https://www.fnnews.com/news/202612171420144410",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 앞으로 관리처분계획 수립 및 인가를 거쳐 주민 이주와 기존 건축물 철거를 진행할 예정이다. 착공 목표 시점은 2028년이다. 이와 함께 LH는 공공재건축 사업 확대를 위한 신규 후보지 발굴에도 나선다. 현재 법률...",
+    "source_url": "https://www.etoday.co.kr/news/view/2662275",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 인가와 이주·철거를 거쳐 2028년 착공할 계획이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로 공공과 조합의 협력을 통해 사업을 구체적인 실행 단계로 끌어낸...",
+    "source_url": "http://www.weeklytoday.com/news/articleView.html?idxno=805949",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "서울",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거를 진행하고 2028년 착공 목표로 사업 속도를 높일 계획이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과 조합의...",
+    "source_url": "https://www.jasm.co.kr/news/view/328506/?sc=Naver",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립과 인가를 거쳐 이주·철거에 나설 예정이다. 착공 목표 시점은 2028년이다. 공공재건축 신규 후보지 발굴에도 나선다. 현재 공공이 단독으로 시행하는 재건축 사업에 법적 상한 용적률의 1....",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03325926645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거를 진행하고 오는 2028년 착공을 목표로 사업을 추진할 계획이다. LH 관계자는 \"관리처분 이후 이주·철거를 거쳐 2028년 착공 목표를 차질 없이 달성하고, 추가...",
+    "source_url": "https://news.tf.co.kr/read/economy/2402393.htm",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립·인가와 이주·철거를 거쳐 2028년 착공을 목표로 하고 있다. 공공 단독 시행 시 법적 상한용적률의 1.3배를 적용하는 인센티브 관련 법 개정이 추진되는 가운데 신규 공공재건축 후보지도...",
+    "source_url": "https://www.betanews.net/article/view/beta202612170122",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "사업구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "현대건설이 시공을 맡았으며 지난 5월 관리처분계획 인가를 거쳐 8월부터 조합원 이주가 시작됐다. 사업구역과 맞닿아 있는 해운정사는 대한불교조계종 종정을 지낸 진제 대선사가 1971년 창건한 사찰로 2015년 전통사찰로...",
+    "source_url": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750179.html",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획 수립 및 인가를 거쳐 이주·철거를 진행하고 2028년 착공 목표로 사업 속도를 높일 계획이다. LH 관계자는 \"이번 중곡아파트 인가는 LH 공공재건축 사업 중 첫 인가 성과로, 공공과 조합의...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261217125000003?input=1195m",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 인가와 이주·철거를 거쳐 2028년 착공할 계획이다. ◆LH, 마을정비형 공공주택 5곳 404호 착공 한국토지주택공사(LH)가 이달 정선여량·정선임계·전북장수·경북영천·함양안의 등 5곳에서...",
+    "source_url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907152",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "민간재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 관리처분계획 수립 및 인가, 이주·철거를 거쳐 2028년 착공할 계획이다. 공공 단독 시행 시 법적 상한 용적률의 1.3배를 적용하는 법률 개정도 추진되고 있어 향후 공공재건축 후보지 추가 발굴에 나설...",
+    "source_url": "https://kpenews.com/View.aspx?No=4363293",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 향후 관리처분계획인가와 이주·철거를 거쳐 2028년 착공할 계획이다. 공공 단독 시행 시 법적 상한 용적률의 1.3배를 적용하는 법률 개정도 추진되고 있는 만큼 추가 사업 후보지 발굴에도 나설 방침이다.",
+    "source_url": "https://www.mk.co.kr/article/12236631",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH는 앞으로 관리처분계획 수립·인가와 이주·철거를 거쳐 2028년 착공을 목표로 사업을 추진할 방침이다. 아울러 현재 법률 개정이 진행 중인 법적상한용적률 1.3배 적용(공공 단독 시행 시) 등 인센티브를 활용해...",
+    "source_url": "http://www.newsdream.kr/news/articleView.html?idxno=124656",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "마천4구역",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "마천4구역은 앞서 지난 2024년 1월 관리처분계획인가를 받은 뒤 그해 9월부터 주민 이주를 시작했다. 이주가 끝난 뒤 공사 시작이 늦어지면 사업비 부담이 커지게 마련이다. 조합과 시공사가 공사비부터 협의해야 하는...",
+    "source_url": "https://www.naeil.com/news/read/612795?ref=naver",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "대연3구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "부산 남구 대연3구역 재개발사업의 공사비 증액 갈등이 IPARK현대산업개발의 과거 약속 이행 여부와 기업... 특히 접수가 지연될 경우 지연 기간만큼 검증금액 확정과 관리처분 총회, 조합원 입주 일정이 순연된다고...",
+    "source_url": "https://www.ppss.kr/news/articleView.html?idxno=327203",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "대연3구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "부산 남구 대연3구역 주택재개발정비사업(대연 디아이엘)을 둘러싼 HDC현대산업개발·롯데건설과... 다만 실제 추가 분담금은 최종 공사비 합의 금액과 조합의 사업비 정산, 관리처분계획 등에 따라 달라질 수 있다....",
+    "source_url": "https://www.ppss.kr/news/articleView.html?idxno=327123",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "대연3구역",
+    "region": "부산",
+    "stage": "관리처분계획인가",
+    "summary": "롯데건설과 HDC현대산업개발이 부산 남구 대연3구역 재개발사업인 '대연 디아이엘'의 추가 공사비를 놓고... 17일 연합뉴스에 따르면 시공사 측은 최근 조합에 공문을 보내 공사비 증액에 따른 도급계약과 관리처분계...",
+    "source_url": "https://www.ppss.kr/news/articleView.html?idxno=327072",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH, 광진구 중곡아파트 공공재건축 사업시행인가…348가구 공급  뉴스핌",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpVTc2c01ENE8tTVBnbVpjUFhxRE1MRE5qOERLT2dhakdHMEZoTW5odndnMXZOWWlERFBKQnhFMlJDbEtoRjZOb3RodURyOXQ1a25DMHVNaDRXSjNL?oc=5",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "광진구",
+    "stage": "관리처분계획인가",
+    "summary": "LH, 광진구 중곡아파트 공공재건축 사업시행계획인가 확보  뉴스투데이",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KRTlxZGowR2UxYUhfOXl6bzBNWE5kczg0dTgwdk1iODF3bWpTVjN2X182aE5vbVVYbWYtY2pBVS0yOWRyRGdCcXhPMlc4RDJtT3pGWVRhdVdPOUNlbUE?oc=5",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "중곡아파트 재건축 사업시행인가 확보…LH 공공재건축 첫 사례  연합뉴스",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTkw5NVlTUkkzTGR3aE45N2hiUkpTOE1aVUdGbHVhWmxaQzA4bHRDUVltM0pzdnpaYmktdjJBYnRjak5KM01YZlV4YzJJY1ZPZTNEMGNPekFyc0VVS1VYZ9IBYEFVX3lxTE5PTkw5NVlTUkkzTGR3aE45N2hiUkpTOE1aVUdGbHVhWmxaQzA4bHRDUVltM0pzdnpaYmktdjJBYnRjak5KM01YZlV4YzJJY1ZPZTNEMGNPekFyc0VVS1VYZw?oc=5",
+    "pub_date": "2026-12-17"
+  },
+  {
+    "zone_name": "공공재건축",
+    "region": "확인 필요",
+    "stage": "관리처분계획인가",
+    "summary": "LH, 공공재건축 첫 사업시행인가…중곡아파트 348가구로 탈바꿈  아이뉴스24",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNMUE2UkJlZ2pRRnNibkozSU9JcEdtTVhxR3kwMUIxNGNKZFZPMHRoQVJTX1BHanpzNGd3Q3B0N1dxSnJZV0NTSDVySQ?oc=5",
     "pub_date": "2026-12-17"
   },
   {
