@@ -1,5 +1,54 @@
 [
   {
+    "housing_name": "HS화성",
+    "region": "화성",
+    "summary": "아파트 공급 물량은 전용면적 84㎡ 267가구다. 단지 인근 천안역에서는 수도권 전철 1호선과 경부선·장항선... 사업비 분담과 개통 일정은 아직 확정되지 않았다. 제5차 국가철도망 구축계획 공청회안에는 경부선 의왕...",
+    "source_url": "http://www.koreastocknews.com/news/articleView.html?idxno=123038",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "서초구",
+    "summary": "/사진=현대건설  현대건설이 서울 서초구 반포동에 들어서는 5007가구 규모의 대단지 아파트 '디에이치... 청약 일정은 2027년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로...",
+    "source_url": "http://www.issuenbiz.com/news/articleView.html?idxno=83020",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "고분양가",
+    "region": "안산시",
+    "summary": "분양가, 대출금리와 규제에 따른 자금조달 부담으로 100가구 이상 미달이 발생하고 있다. GS건설이 경기 안산시 상록구 성포동에 공급한 아르뮤제자이는 지난달 937가구에 대한 1·2순위 청약을 진행했으나 496건 접수...",
+    "source_url": "https://www.newspim.com/news/view/20261224000819",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "서해종합건설",
+    "region": "검단구",
+    "summary": "-검단구 왕길동 일원 지하 3층~지상 최고 36층, 6개 동, 전용 84㎡ 단일면적 총 620가구 -28일 특별공급·29일 1순위 청약… 인천2호선 검단사거리역 도보 약 5분 역세권 서해종합건설이 24일 ‘검단 서해그랑블 라비에’의...",
+    "source_url": "https://isplus.com/article/view/isp202612240049",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "결혼하면 100만원",
+    "region": "확인 필요",
+    "summary": "민영주택 청약 물량의 10%를 출산 가구에 별도 배정하는 '신생아 특별공급'은 올해 6월부터 시행 중이다. 방학엔 '일주일 육아휴직' 자녀를 키우는 직장인은 단기 육아휴직을 활용할 수 있다. 방학이나 휴원·휴교, 자녀의...",
+    "source_url": "https://view.asiae.co.kr/article/2026122414065821245",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "디에이치반포124",
+    "region": "확인 필요",
+    "summary": "한편 디에이치반포 124는 2027년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순으로 진행될 예정이다. 당첨자 발표는 1월 13일이며, 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월...",
+    "source_url": "https://www.ceoscoredaily.com/page/view/2026121714355950284",
+    "pub_date": "2026-12-25"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "반포동",
+    "summary": "4일 특별공급부터 청약을 받기로 했다고 25일 밝혔다. 반포동 일대에 짓는 디에이치 반포124는 지하 5층~지상 최고 35층, 50개 동, 5007가구 규모다. 이중 1801가구가 일반분양으로 나온다. 전용면적은 59~130㎡이고...",
+    "source_url": "https://www.seoultimes.news/news/article.html?no=2000103994",
+    "pub_date": "2026-12-25"
+  },
+  {
     "housing_name": "씨에이이앤씨",
     "region": "은평구",
     "summary": "청약 일정은 내년 1월4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자 발표는 1월13일이며 정당계약은 1월25일부터 27일까지 진행된다. 홍보관은 서울 은평구...",
@@ -39,6 +88,258 @@
     "region": "확인 필요",
     "summary": "이벤트는 1인 1계좌에 한해 참여할 수 있으며, 당첨자는 내년 2월 12일 발표한다. 5만 원을 초과하는 경품에... 키움증권, 퇴직연금 전용 ELS 2종 출시…24일부터 청약 키움증권(대표이사 엄주성)이 퇴직연금 전용...",
     "source_url": "https://www.rcast.co.kr/news/articleView.html?idxno=32400",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "디에이치 반포124",
+    "region": "확인 필요",
+    "summary": "분양 일정에 돌입한다. 전용면적 84㎡의 최고 분양가는 35억 원에 육박한다. 분양가상한제 적용 단지 중 역대 최고 수준이지만 인근 신축 아파트와 수십억 원의 가격 차이가 있어 청약 수요가 대거 몰릴...",
+    "source_url": "https://www.news1.kr/realestate/general/6398212",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "서해종합건설",
+    "region": "인천",
+    "summary": "서해종합건설이 인천 검단지역에 620가구 규모의 아파트를 공급하며 연말 분양시장 공략에 나섰다.... 청약 일정은 오는 28일 특별공급을 시작으로 29일 1순위, 30일 2순위 청약 접수 순으로 진행된다. 당첨자 발표일은...",
+    "source_url": "https://biz.heraldcorp.com/article/10979931?ref=naver",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "지하5~지상35층 아파트 50개동 5,007세대 규모로 이 가운데 전용면적 59~130㎡ 1,801세대를 일반분양한다. 분양 일정은 내년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순으로 진행될...",
+    "source_url": "https://www.arunews.com/news/articleView.html?idxno=71249",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "디에이치 반포124",
+    "region": "확인 필요",
+    "summary": "주 청약 일정이 확정됐다. 일반분양 물량은 1801가구로, 전용면적 84㎡가 전체의 4분의 3을 차지한다.... 주변 신축 아파트와 비교하면 분양가와 시세 간 격차는 여전히 크다. 인근 래미안 원베일리와...",
+    "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517778",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "일반 아파트(2.3m)보다 25㎝ 높아 실내 개방감이 확연했다. 다만 일반분양 세대는 한강 조망이 아닌 남향... 분양 일정은 2027년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약...",
+    "source_url": "https://www.seoulfn.com/news/articleView.html?idxno=646802",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "아이스링크",
+    "region": "확인 필요",
+    "summary": "청약 일정은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 접수를... 현장 관계자는 \"디에이치 반포124가 지향하는 것은 단순히 좋은 시설을 갖춘 아파트가 아니라, 단지 안에서...",
+    "source_url": "https://www.theguru.co.kr/news/article.html?no=111214",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "반포주공1단지의 귀환",
+    "region": "확인 필요",
+    "summary": "인근 단지와의 가격 차이만큼이나 계약금부터 잔금까지 납부 일정에 맞춰 자금을 마련할 수 있느냐가 청약을 결정할 변수다. 반포주공1단지가 들어서던 1970년대에는 대단지 아파트 자체가 새로운 주거 방식이었다....",
+    "source_url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207062",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "12월 다섯째주",
+    "region": "영종하늘도시",
+    "summary": "자이에스앤디는 오는 29일 인천 영종하늘도시 A18블록에 공급하는 '영종 에테르 자이르네' 1순위 청약 접수를 진행한다. 분양가상한제가 적용되는 단지로 지하 2층~지상 20층, 5개 동, 총 438가구 규모로 조성된다....",
+    "source_url": "https://www.fnnews.com/news/202612241733551890",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "일반분양 물량의 전용면적은 59~130㎡이며 분양가상한제가 적용된다. 청약 접수는 내년 1월 4일 특별공급부터다. 이어 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 받는다. 당첨자는 13일 가려지고...",
+    "source_url": "https://www.cstimes.com/news/articleView.html?idxno=733377",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "추미애 경기지사",
+    "region": "확인 필요",
+    "summary": "분양가의 25%에 해당하는 지분을 먼저 취득하고 나머지 지분을 20년에 걸쳐 나눠 취득하는 방식이다. 총 2만946건의 청약이 접수됐으며 일반공급 1순위 경쟁률은 100.5대 1, 청년 특별공급 평균 경쟁률은 160대 1을 기록했다....",
+    "source_url": "https://www.news2day.co.kr/article/20261224500245",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자 발표는 1월 13일이며 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월 13일까지다....",
+    "source_url": "https://www.betanews.net/article/view/beta202612240163",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "분양 일정은 2027년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약이 진행되며, 1월 13일 당첨자 발표 예정이다. 정당계약은 1월 30일부터 2월 13일까지 진행되며, 설 연휴 4일은 제외다....",
+    "source_url": "https://www.econovill.com/news/articleView.html?idxno=762251",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 2027년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자는 1월 13일 발표하며, 계약 기간은 설 연휴 4일을 제외하고 1월 30일부터 2월 13일까지다....",
+    "source_url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94422",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자 발표는 1월 13일이며, 정당계약은 설 연휴 4일을 제외하고 1월 30일부터 2월 13일까지다....",
+    "source_url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365133",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "서초구",
+    "summary": "총 5007가구 가운데 전용면적 59~130㎡ 1801가구를 일반분양하며, 2027년 1월 4일부터 특별공급을 시작으로 청약 일정을 진행할 예정이다. /사진=현대건설 대건설이 서울 서초구 반포주공1단지 재건축 사업을 통해...",
+    "source_url": "https://www.businessplus.kr/news/articleView.html?idxno=122068",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "분양 일정은 2027년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순이다. 당첨자 발표는 1월 13일, 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월 13일까지 진행된다. 갤러리는...",
+    "source_url": "https://www.gokorea.kr/news/articleView.html?idxno=890479",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "내년 1월4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순으로 분양이 진행된다. 당첨자 발표는 1월13일이다. 일반분양가가 3.3㎡(1평)당 9천768만원으로 책정돼 분양가상한제 적용 단지 중...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261224150300003?input=1195m",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "[이미지=현대건설] 청약 일정은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자 발표일은 1월 13일이며 정당계약 기간은 설 연휴 4일을 제외한 1월...",
+    "source_url": "https://hbnpress.com/news/view/1065598813402116",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자는 1월 13일 발표한다. 정당계약 기간은 1월 30일부터 2월 13일까지로 설 연휴 나흘은 제외된다....",
+    "source_url": "https://www.moneystorm.kr/news/articleView.html?idxno=10022",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "서초구",
+    "summary": "내년 1월 4일 특별공급·5~6일 1순위 청약 실내 아이스링크·50m 수영장 등 커뮤니티 조성 인더뉴스 제해영 기자ㅣ현대건설은 오는 25일 서울 서초구 반포주공1단지 1·2·4주구 재건축 사업인 ‘디에이치 반포124’의...",
+    "source_url": "https://www.inthenews.co.kr/news/article.html?no=96394",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "분양 일정은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순으로 진행될 예정이다. 당첨자 발표는 1월 13일이며 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월...",
+    "source_url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56416",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "청약 일정은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자는 1월 13일 발표하며, 정당계약 기간은 설 연휴 4일을 제외한 1월 30일부터 2월...",
+    "source_url": "https://www.ziksir.com/news/articleView.html?idxno=158442",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 청약이 진행될 예정이다. 당첨자 발표는 1월 13일이다. 갤러리는 현대건설의 고급 주거 브랜드인 디에이치 브랜드의...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490181.html",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "현대건설",
+    "region": "확인 필요",
+    "summary": "분양 일정은 2027년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 청약 순이다. 발표는 1월 13일이며, 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월 13일까지 진행된다. 갤러리는...",
+    "source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430249",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "아이스링크",
+    "region": "확인 필요",
+    "summary": "청약은 2027년 1월 4일 특별공급, 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자는 1월 13일 발표하며, 정당계약은 설 연휴 4일을 제외한 1월 30일부터 2월 13일까지다. 갤러리는 '단 하나의...",
+    "source_url": "https://www.bizwork.co.kr/news/articleView.html?idxno=422130",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "서대문포레스트힐 중앙하이츠",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 4일 특별공급을 시작으로 5일 1순위 해당지역, 6일 1순위 기타지역, 7일 2순위 순으로 진행된다. 당첨자 발표는 1월 13일, 정당계약은 1월 25일부터 27일까지다. 계약금은 분양가의 10%로 1차 계약금 2...",
+    "source_url": "https://www.apnews.kr/news/articleView.html?idxno=3054567",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "추미애 민선 9기 경기도 6개월",
+    "region": "경기도",
+    "summary": "청약에는 2만946건이 접수됐고 일반공급 1순위 경쟁률은 100.5대 1, 청년 특별공급 평균 경쟁률은 160대 1을 기록했다. 도는 3기 신도시 등으로 공급을 확대할 계획이다. ◇ 살던 집에서 받는 의료·돌봄과 민간협력 민선 9기...",
+    "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2035128",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 11일부터 사흘간 인터넷으로 진행하며, 당첨자는 5월 발표할 예정이다. SH는 행복주택 486세대 입주자 모집 공고를 23일 오후 4시 누리집에 게시한다고 밝혔다. 이번 공급 물량은 기존 입주자 퇴거와...",
+    "source_url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365060",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약 접수는 내년 1월 20일부터 22일까지 SH 인터넷 청약 시스템에서 진행된다. 서류 심사와 당첨자 발표를 거쳐 내년 6월부터 순차적으로 입주할 예정이다. 황상하 SH 사장은 \"신혼부부가 출산과 양육을 이어가는...",
+    "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=156507",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "SH는 24일 누리집에 '2026년 제2차 일반주택형 미리내집' 입주자 모집 공고문을 게시하고, 내년 1월 20일부터 22일까지 사흘간 SH 인터넷 청약 시스템을 통해 신청을 받는다고 밝혔다. 서류 심사와 당첨자 발표 절차를 거쳐...",
+    "source_url": "https://www.businessplus.kr/news/articleView.html?idxno=122061",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약 접수는 내년 1월 20~22일 사흘간 SH 인터넷 청약 시스템을 통해 진행된다. 서류 심사와 당첨자 발표 등 후속 절차를 마친 뒤 내년 6월부터 입주가 시작된다. 황상하 SH 사장은 \"신혼부부가 출산과 양육을 이어가는...",
+    "source_url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270077",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 20~22일에 SH 인터넷 청약 시스템에서 접수한다. 서류 심사와 당첨자 발표를 거쳐 입주는 내년 6월부터 순차적으로 진행된다. 황상하 SH 사장은 \"신혼부부가 출산과 양육을 이어가는 동안 주거 걱정...",
+    "source_url": "https://www.newspim.com/news/view/20261224000869",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 20일부터 22일까지 SH 인터넷 청약시스템을 통해 접수한다. 서류 심사와 당첨자 발표를 거쳐 내년 6월부터 순차적으로 입주할 예정이다. 황상하 SH 사장은 “신혼부부의 출산·양육 과정에서 발생하는...",
+    "source_url": "https://www.viva100.com/article/20261224500511",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약 접수는 내년 1월 20~22일 사흘간 SH 인터넷 청약 시스템을 통해 진행된다. 서류 심사와 당첨자 발표 등 후속 절차를 마친 뒤 내년 6월부터 입주가 시작된다. 황상하 SH 사장은 “신혼부부가 출산과 양육을 이어가는...",
+    "source_url": "https://biz.heraldcorp.com/article/10979844?ref=naver",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "청약은 내년 1월 20~22일 SH 인터넷 청약 시스템에서 접수한다. 서류 심사와 당첨자 발표를 거쳐 내년 6월부터 순차적으로 입주한다. 황상하 SH 사장은 \"신혼부부가 출산과 양육을 이어가는 동안 주거 걱정 없이 생활할...",
+    "source_url": "https://www.newsis.com/view/NISX20261224_0003923075",
+    "pub_date": "2026-12-24"
+  },
+  {
+    "housing_name": "SH",
+    "region": "확인 필요",
+    "summary": "인터넷 청약을 접수한다고 밝혔습니다. 이번 공급 물량은 신규 주택 55세대와 잔여 공가 31세대입니다. SH가... 당첨자는 서류 심사 등을 거쳐 발표하며 2027년 6월부터 순차적으로 입주할 예정입니다. 황상하 SH 사장은...",
+    "source_url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127007",
     "pub_date": "2026-12-24"
   },
   {
